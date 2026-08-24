@@ -1,0 +1,424 @@
+id: '@xiaolingisdabest/Seelen-Community'
+metadata:
+  displayName:
+    en: Seelen Community Theme
+  description:
+    en: >-
+      A theme Made By Seelen Community. 
+  tags:
+    - power-menu
+  appTargetVersion:
+    - 2
+    - 8
+    - 2
+  path: null
+  filename: null
+  bundled: false
+  downloaded_at: null
+
+settings:
+
+settings:
+  - syntax: <string>
+    label:
+      en: • Power Menu Background Image URL
+    description:
+      en: Set the background image of the power menu.
+    tip:
+      en: Specify the URL of the image (e.g., 'url(image.png)').
+    name: '--power-menu-bg-image-url'
+    initialValue: none
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Background Size
+    description:
+      en: Set the background size of the power menu.
+    tip:
+      en: >-
+        Use CSS background-size values (e.g., 'cover', 'fill', 'fit' or using
+        percentages like '100% 100%').
+    name: '--power-menu-bg-size'
+    initialValue: cover
+    options: null
+  - syntax: <color>
+    label:
+      en: • Power Menu Background Color
+    description:
+      en: Set the background color of the power menu.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-bg-color'
+    initialValue: '#000000'
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Background Filters
+    description:
+      en: Set the background filters of the power menu.
+    tip:
+      en: Specify CSS filter values (e.g., 'blur(5px) brightness(0.8)').
+    name: '--power-menu-bg-filters'
+    initialValue: opacity(80%)
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Profile Picture Filters
+    description:
+      en: Set the font weight for the username text in the power menu.
+    tip:
+      en: >-
+        Specify a valid CSS font-weight value (e.g., 'normal', 'bold', from 100
+        to 900, etc.).
+    name: '--power-menu-username-font-weight'
+    initialValue: opacity(100%)
+    options: null
+  - syntax: <length>
+    label:
+      en: • Power Menu Profile Picture Border Radius
+    description:
+      en: Set the border radius of the profile picture in the power menu.
+    tip:
+      en: >-
+        Specify the border radius in pixels (e.g., '40px' for a circular
+        picture).
+    name: '--power-menu-profile-pic-border-radius'
+    initialValue: 40
+    initialValueUnit: px
+  - syntax: <color>
+    label:
+      en: • Power Menu Profile Picture Border Color
+    description:
+      en: Set the border color of the profile picture in the power menu.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-profile-pic-border-color'
+    initialValue: '#FFFFFF'
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Profile Picture Border Style
+    description:
+      en: Set the border style of the profile picture in the power menu.
+    tip:
+      en: >-
+        Use any valid CSS border-style value (e.g., 'solid' for none, 'dashed',
+        'dotted', 'groove', etc.).
+    name: '--power-menu-profile-pic-border-style'
+    initialValue: solid
+    options: null
+  - syntax: <length>
+    label:
+      en: • Power Menu Profile Picture Border Thickness
+    description:
+      en: Set the border width of the profile picture in the power menu.
+    tip:
+      en: Specify the border width in pixels (e.g., '2px').
+    name: '--power-menu-profile-pic-border-width'
+    initialValue: 2
+    initialValueUnit: px
+  - syntax: <color>
+    label:
+      en: • Power Menu Username Text Color
+    description:
+      en: Set the text color of the username in the power menu.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-username-text-color'
+    initialValue: '#FFFFFF'
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Username Font Family
+    description:
+      en: Set the font family for the username text in the power menu.
+    tip:
+      en: Specify a valid CSS font-family value (e.g., 'Arial, sans-serif').
+    name: '--power-menu-username-font-family'
+    initialValue: Arial, sans-serif
+    options: null
+  - syntax: <length>
+    label:
+      en: • Power Menu Username Font Size
+    description:
+      en: Set the font size for the username text in the power menu.
+    tip:
+      en: Specify the font size in pixels (e.g., '14px').
+    name: '--power-menu-username-font-size'
+    initialValue: 24
+    initialValueUnit: px
+  - syntax: <string>
+    label:
+      en: • Power Menu Button Font Weight
+    description:
+      en: Set the font weight for the buttons in the power menu.
+    tip:
+      en: >-
+        Specify a valid CSS font-weight value (e.g., 'normal', 'bold', from 100
+        to 900, etc.).
+    name: '--power-menu-button-font-weight'
+    initialValue: '100'
+    options:
+      - '100'
+      - '200'
+      - '300'
+      - '400'
+      - '500'
+      - '600'
+      - '700'
+      - '800'
+      - '900'
+      - normal
+      - bold
+      - bolder
+      - lighter
+  - syntax: <color>
+    label:
+      en: • Power Menu Email Text Color
+    description:
+      en: Set the text color of the power menu options.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-email-text-color'
+    initialValue: '#FFFFFF'
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Email Font Family
+    description:
+      en: Set the font family for the email text in the power menu.
+    tip:
+      en: Specify a valid CSS font-family value (e.g., 'Arial, sans-serif').
+    name: '--power-menu-email-font-family'
+    initialValue: Arial, sans-serif
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Email Font Weight
+    description:
+      en: Set the font weight for the email text in the power menu.
+    tip:
+      en: >-
+        Specify a valid CSS font-weight value (e.g., 'normal', 'bold', from 100
+        to 900, etc.).
+    name: '--power-menu-email-font-weight'
+    initialValue: '100'
+    options:
+      - '100'
+      - '200'
+      - '300'
+      - '400'
+      - '500'
+      - '600'
+      - '700'
+      - '800'
+      - '900'
+      - normal
+      - bold
+      - bolder
+      - lighter
+  - syntax: <length>
+    label:
+      en: • Power Menu Email Font Size
+    description:
+      en: Set the font size for the email text in the power menu.
+    tip:
+      en: Specify the font size in pixels (e.g., '14px').
+    name: '--power-menu-email-font-size'
+    initialValue: 24
+    initialValueUnit: px
+  - syntax: <string>
+    label:
+      en: • Power Menu Button Background Image URL
+    description:
+      en: Set the background image of all the power menu buttons.
+    tip:
+      en: Specify the URL of the image (e.g., 'url(image.png)').
+    name: '--power-menu-button-bg-image-url'
+    initialValue: none
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Button Background Size
+    description:
+      en: Set the background size of the power menu buttons.
+    tip:
+      en: >-
+        Use CSS background-size values (e.g., 'cover', 'fill', 'fit' or using
+        percentages like '100% 100%').
+    name: '--power-menu-button-bg-size'
+    initialValue: cover
+    options: null
+  - syntax: <color>
+    label:
+      en: • Power Menu Button Background Color
+    description:
+      en: Set the background color of the power menu buttons.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-button-bg-color'
+    initialValue: '#000000'
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Button Background Filters
+    description:
+      en: Set the background filters of the power menu buttons.
+    tip:
+      en: Specify CSS filter values (e.g., 'blur(5px) brightness(0.8)').
+    name: '--power-menu-button-bg-filters'
+    initialValue: opacity(80%)
+    options: null
+  - syntax: <length>
+    label:
+      en: • Power Menu Button Border Radius
+    description:
+      en: Set the border radius of the buttons in the power menu.
+    tip:
+      en: >-
+        Specify the border radius in pixels (e.g., '40px' for a circular
+        picture).
+    name: '--power-menu-button-border-radius'
+    initialValue: 40
+    initialValueUnit: px
+  - syntax: <color>
+    label:
+      en: • Power Menu Button Border Color
+    description:
+      en: Set the border color of the buttons in the power menu.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-button-border-color'
+    initialValue: '#FFFFFF'
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Button Border Style
+    description:
+      en: Set the border style of the buttons in the power menu.
+    tip:
+      en: >-
+        Use any valid CSS border-style value (e.g., 'solid' for none, 'dashed',
+        'dotted', 'groove', etc.).
+    name: '--power-menu-button-border-style'
+    initialValue: solid
+    options: null
+  - syntax: <length>
+    label:
+      en: • Power Menu Button Border Thickness
+    description:
+      en: Set the border width of the buttons in the power menu.
+    tip:
+      en: Specify the border width in pixels (e.g., '2px').
+    name: '--power-menu-button-border-width'
+    initialValue: 2
+    initialValueUnit: px
+  - syntax: <color>
+    label:
+      en: • Power Menu Button Text Color
+    description:
+      en: Set the text color of the buttons in the power menu.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-button-text-color'
+    initialValue: '#FFFFFF'
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Button Font Family
+    description:
+      en: Set the font family for the buttons in the power menu.
+    tip:
+      en: Specify a valid CSS font-family value (e.g., 'Arial, sans-serif').
+    name: '--power-menu-button-font-family'
+    initialValue: Arial, sans-serif
+    options: null
+  - syntax: <string>
+    label:
+      en: • Power Menu Button Font Weight
+    description:
+      en: Set the font weight for the buttons in the power menu.
+    tip:
+      en: >-
+        Specify a valid CSS font-weight value (e.g., 'normal', 'bold', from 100
+        to 900, etc.).
+    name: '--power-menu-button-font-weight'
+    initialValue: '100'
+    options:
+      - '100'
+      - '200'
+      - '300'
+      - '400'
+      - '500'
+      - '600'
+      - '700'
+      - '800'
+      - '900'
+      - normal
+      - bold
+      - bolder
+      - lighter
+  - syntax: <length>
+    label:
+      en: • Power Menu Button Font Size
+    description:
+      en: Set the font size for the buttons in the power menu.
+    tip:
+      en: Specify the font size in pixels (e.g., '14px').
+    name: '--power-menu-button-font-size'
+    initialValue: 24
+    initialValueUnit: px
+  - syntax: <color>
+    label:
+      en: • Power Menu Button Icon Color
+    description:
+      en: Set the icon color for the buttons in the power menu.
+    tip:
+      en: Use any valid CSS color format (e.g., hex, rgb, rgba).
+    name: '--power-menu-button-icon-color'
+    initialValue: '#FFFFFF'
+    options: null
+styles:
+  '@seelen/power-menu': |
+    /* ################################################ */
+    /* ==========  Power Menu User Settings  ========== */
+    /* ################################################ */
+    .power-menu-overlay {
+      background-color: var(--power-menu-bg-color);
+      background-image: var(--power-menu-bg-image-url);
+      background-size: var(--power-menu-bg-size, cover);
+      filter: var(--power-menu-bg-filters);
+    } .power-menu-user-profile {
+      border: var(--power-menu-profile-pic-border-width) var(--power-menu-profile-pic-border-style) var(--power-menu-profile-pic-border-color);
+      border-radius: var(--power-menu-profile-pic-border-radius);
+    } .power-menu-user-email {
+      font-family: var(--power-menu-email-font-family);
+      font-size: var(--power-menu-email-font-size);
+      font-weight: var(--power-menu-email-font-weight);
+      color: var(--power-menu-email-text-color);
+    } .power-menu-bye-bye {
+      font-family: var(--power-menu-username-font-family);
+      font-size: var(--power-menu-username-font-size);
+      font-weight: var(--power-menu-username-font-weight);
+      color: var(--power-menu-username-text-color);
+    }
+    /* ################################################ */
+    /* ========== Power Menu Button Settings ========== */
+    /* ################################################ */ .power-menu-item {
+      background-color: var(--power-menu-button-bg-color);
+      background-image: var(--power-menu-button-bg-image-url);
+      background-size: var(--power-menu-button-bg-size, cover);
+      filter: var(--power-menu-button-bg-filters);
+      border: var(--power-menu-button-border-width) var(--power-menu-button-border-style) var(--power-menu-button-border-color);
+      border-radius: var(--power-menu-button-border-radius);
+      color: var(--power-menu-button-text-color);
+      font-family: var(--power-menu-button-font-family);
+      font-size: var(--power-menu-button-font-size);
+    } .slu-icon {
+      color: var(--power-menu-button-icon-color);
+    } .power-menu-user-profile {
+      filter: none;
+    }
+sharedStyles: ''
+
+

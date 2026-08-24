@@ -1,0 +1,4354 @@
+id: '@xiaolingisdabest/Seelen-Community'
+metadata:
+  displayName:
+    en: Seelen Community Theme
+  description:
+    en: >-
+      A theme Made By Seelen Community. 
+  tags:
+    - window-manager
+  appTargetVersion:
+    - 2
+    - 8
+    - 2
+  path: null
+  filename: null
+  bundled: false
+  downloaded_at: null
+  
+settings:
+  - group:
+      header: ✦ General
+      items:
+        - syntax: <string>
+          label: ● Theme Name
+          description: null
+          tip: null
+          name: '--wm-c-theme-name'
+          initialValue: 'Default'
+          options:
+          - Default
+          - Add Your Own By Editing This File
+  - group:
+      header: ✦ Unfocused Window
+      items:
+        - group:
+            header:  Border Color
+            items:
+              - group:
+                  header: ❯ Top
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-top-border-color'
+                      initialValue: '#0091F8'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-top-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+              - group:
+                  header: ❯ Bottom
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-bottom-border-color'
+                      initialValue: '#0091F8'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-bottom-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+              - group:
+                  header: ❯ Right
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-right-border-color'
+                      initialValue: '#0091F8'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-right-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+              - group:
+                  header: ❯ Left
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-left-border-color'
+                      initialValue: '#0091F8'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-left-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+        - group:
+            header:  Border Graphic
+            items:
+              - syntax: <string>
+                label: ● Graphic
+                description: >-
+                  Set a image or gradiant as the border. Make the above colors
+                  transparent for no overlap.
+                tip: >-
+                  ● Image: url('https://example.png')   ● Gradients: Linear,
+                  Radial, Conic >    ❖ Quick Overview - Refer to CSS Doc:
+                  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ • linear-gradient(direction,
+                  color, color, ...)                             ❯ direction =
+                  'to top', 'to right',       'to bottom', 'to left'
+                               • radial-gradient(shape at pos, color, color,
+                  ...)                             ❯ shape: circle, ellipse
+                                ❯ pos: 'center', 'top', 'bottom', 'left',    
+                  'right'                          • conic-gradient(from angle
+                  at pos, color)  ➔  angle: '0deg', '45deg', etc
+                name: '--wm-c-border-image'
+                initialValue: none
+                options: null
+              - syntax: <length>
+                label: ● Offset
+                description: null
+                tip: Negative = outward, Positive = inward
+                name: '--wm-c-border-image-dist-from-win'
+                initialValue: -3
+                initialValueUnit: px
+              - group:
+                  header: ❯ Image Focal Position
+                  items:
+                    - syntax: <string>
+                      label: ● Vertical Area of Focus
+                      description: null
+                      tip: null
+                      name: '--wm-c-border-image-pos-vert'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - syntax: <string>
+                      label: ● Horizontal Area of Focus
+                      description: null
+                      tip: null
+                      name: '--wm-c-border-image-pos-hori'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+              - group:
+                  header: ❯ Filters for the Graphic
+                  items:
+                    - syntax: <number>
+                      label: ● Grayscale
+                      description: null
+                      tip: 0 = none, 1 = grayscale
+                      name: '--wm-c-border-image-filter-grayscale'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Brightness
+                      description: null
+                      tip: 0 = dim, 2 = bright
+                      name: '--wm-c-border-image-filter-brightness'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Contrast
+                      description: null
+                      tip: 0 = none, 2 = high contrast
+                      name: '--wm-c-border-image-filter-contrast'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <string>
+                      label: ● Color Hue
+                      description: null
+                      tip: Rotate from 0 to 360 degrees
+                      name: '--wm-c-border-image-filter-hue-rotate'
+                      initialValue: 0deg
+                      options: null
+                    - syntax: <number>
+                      label: ● Color Invert
+                      description: null
+                      tip: 0 = none, 1 = inverted
+                      name: '--wm-c-border-image-filter-invert'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Saturation
+                      description: null
+                      tip: 0 = desaturated, 2 = saturated
+                      name: '--wm-c-border-image-filter-saturate'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Sepia
+                      description: null
+                      tip: 0 = none, 1 = full sepia
+                      name: '--wm-c-border-image-filter-sepia'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Opacity
+                      description: null
+                      tip: 0 = transparent, 1 = opaque
+                      name: '--wm-c-border-image-filter-opacity'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+        - group:
+            header:  Corner Rounding
+            items:
+              - syntax: <length>
+                label: ● Top Left
+                description: null
+                tip: null
+                name: '--wm-c-top-left-border-radius'
+                initialValue: 10
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Top Right
+                description: null
+                tip: null
+                name: '--wm-c-top-right-border-radius'
+                initialValue: 10
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Left
+                description: null
+                tip: null
+                name: '--wm-c-bottom-left-border-radius'
+                initialValue: 10
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Right
+                description: null
+                tip: null
+                name: '--wm-c-bottom-right-border-radius'
+                initialValue: 10
+                initialValueUnit: px
+        - group:
+            header:  Drop Shadow
+            items:
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--wm-c-shadow-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <length>
+                label: ● Blur
+                description: null
+                tip: 0 = sharp, higher = blurred
+                name: '--wm-c-shadow-blur'
+                initialValue: 0
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Radius
+                description: null
+                tip: Negative = smaller, Positive = bigger
+                name: '--wm-c-shadow-spread'
+                initialValue: 0
+                initialValueUnit: px
+              - group:
+                  header: ❯ Position
+                  items:
+                    - syntax: <length>
+                      label: ● Horizontal Offset
+                      description: null
+                      tip: Negative = left, Positive = right
+                      name: '--wm-c-shadow-x'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Vertical Offset
+                      description: null
+                      tip: Negative = up, Positive = down
+                      name: '--wm-c-shadow-y'
+                      initialValue: 0
+                      initialValueUnit: px
+  - group:
+      header: ✦ Focused Window
+      items:
+        - group:
+            header:  Border Color
+            items:
+              - group:
+                  header: ❯ Top
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-top-border-color-state'
+                      initialValue: '#4CC2FF'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-top-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+              - group:
+                  header: ❯ Bottom
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-bottom-border-color-state'
+                      initialValue: '#4CC2FF'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-bottom-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+              - group:
+                  header: ❯ Right
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-right-border-color-state'
+                      initialValue: '#4CC2FF'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-right-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+              - group:
+                  header: ❯ Left
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-left-border-color-state'
+                      initialValue: '#4CC2FF'
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-left-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - double
+                        - groove
+                        - ridge
+                        - inset
+                        - outset
+        - group:
+            header:  Border Graphic
+            items:
+              - syntax: <string>
+                label: ● Graphic
+                description: >-
+                  Set a image or gradiant as the border. Make the above colors
+                  transparent for no overlap.
+                tip: >-
+                  ● Image: url('https://example.png')   ● Gradients: Linear,
+                  Radial, Conic >    ❖ Quick Overview - Refer to CSS Doc:
+                  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ • linear-gradient(direction,
+                  color, color, ...)                             ❯ direction =
+                  'to top', 'to right',       'to bottom', 'to left'
+                               • radial-gradient(shape at pos, color, color,
+                  ...)                             ❯ shape: circle, ellipse
+                                ❯ pos: 'center', 'top', 'bottom', 'left',    
+                  'right'                          • conic-gradient(from angle
+                  at pos, color)  ➔  angle: '0deg', '45deg', etc
+                name: '--wm-c-border-image-state'
+                initialValue: none
+                options: null
+              - syntax: <length>
+                label: ● Offset
+                description: null
+                tip: Negative = outward, Positive = inward
+                name: '--wm-c-border-image-dist-from-win-state'
+                initialValue: -3
+                initialValueUnit: px
+              - group:
+                  header: ❯ Image Focal Position
+                  items:
+                    - syntax: <string>
+                      label: ● Vertical Area of Focus
+                      description: null
+                      tip: null
+                      name: '--wm-c-border-image-pos-vert-state'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - syntax: <string>
+                      label: ● Horizontal Area of Focus
+                      description: null
+                      tip: null
+                      name: '--wm-c-border-image-pos-hori-state'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+              - group:
+                  header: ❯ Filters for the Graphic
+                  items:
+                    - syntax: <number>
+                      label: ● Grayscale
+                      description: null
+                      tip: 0 = none, 1 = grayscale
+                      name: '--wm-c-border-image-filter-grayscale-state'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Brightness
+                      description: null
+                      tip: 0 = dim, 2 = bright
+                      name: '--wm-c-border-image-filter-brightness-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Contrast
+                      description: null
+                      tip: 0 = none, 2 = high contrast
+                      name: '--wm-c-border-image-filter-contrast-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <string>
+                      label: ● Color Hue
+                      description: null
+                      tip: Rotate from 0 to 360 degrees
+                      name: '--wm-c-border-image-filter-hue-rotate-state'
+                      initialValue: 0deg
+                      options: null
+                    - syntax: <number>
+                      label: ● Color Invert
+                      description: null
+                      tip: 0 = none, 1 = inverted
+                      name: '--wm-c-border-image-filter-invert-state'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Saturation
+                      description: null
+                      tip: 0 = desaturated, 2 = saturated
+                      name: '--wm-c-border-image-filter-saturate-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Sepia
+                      description: null
+                      tip: 0 = none, 1 = full sepia
+                      name: '--wm-c-border-image-filter-sepia-state'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Opacity
+                      description: null
+                      tip: 0 = transparent, 1 = opaque
+                      name: '--wm-c-border-image-filter-opacity-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+        - group:
+            header:  Corner Rounding
+            items:
+              - syntax: <length>
+                label: ● Top Left
+                description: null
+                tip: null
+                name: '--wm-c-top-left-border-radius-state'
+                initialValue: 10
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Top Right
+                description: null
+                tip: null
+                name: '--wm-c-top-right-border-radius-state'
+                initialValue: 10
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Left
+                description: null
+                tip: null
+                name: '--wm-c-bottom-left-border-radius-state'
+                initialValue: 10
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Right
+                description: null
+                tip: null
+                name: '--wm-c-bottom-right-border-radius-state'
+                initialValue: 10
+                initialValueUnit: px
+        - group:
+            header:  Drop Shadow
+            items:
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--wm-c-shadow-color-state'
+                initialValue: '#00000080'
+                options: null
+              - syntax: <length>
+                label: ● Blur
+                description: null
+                tip: 0 = sharp, higher = blurred
+                name: '--wm-c-shadow-blur-state'
+                initialValue: 3
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Radius
+                description: null
+                tip: Negative = smaller, Positive = bigger
+                name: '--wm-c-shadow-spread-state'
+                initialValue: 0
+                initialValueUnit: px
+              - group:
+                  header: ' ❯ Position'
+                  items:
+                    - syntax: <length>
+                      label: ● Horizontal Offset
+                      description: null
+                      tip: Negative = left, Positive = right
+                      name: '--wm-c-shadow-x-state'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Vertical Offset
+                      description: null
+                      tip: Negative = up, Positive = down
+                      name: '--wm-c-shadow-y-state'
+                      initialValue: 2
+                      initialValueUnit: px
+  - group:
+      header: ✦ Window Transitions
+      items:
+        - syntax: <string>
+          label: ● Border Color
+          description: null
+          tip: >-
+            ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+            cubic-bezier(x1,y1,x2,y2)
+          name: '--wm-c-border-color-transition'
+          initialValue: 0.4s ease
+          options: null
+        - syntax: <string>
+          label: ● Border Graphic
+          description: null
+          tip: >-
+            ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+            cubic-bezier(x1,y1,x2,y2)
+          name: '--wm-c-border-image-background-image-transition'
+          initialValue: 0.4s ease
+          options: null
+        - syntax: <string>
+          label: ● Graphic Filters
+          description: null
+          tip: >-
+            ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+            cubic-bezier(x1,y1,x2,y2)
+          name: '--wm-c-border-image-filter-transition'
+          initialValue: 0.4s ease
+          options: null
+        - syntax: <string>
+          label: ● Corner Rounding
+          description: null
+          tip: >-
+            ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+            cubic-bezier(x1,y1,x2,y2)
+          name: '--wm-c-border-radius-transition'
+          initialValue: 1.0s ease
+          options: null
+        - syntax: <string>
+          label: ● Drop Shadow
+          description: null
+          tip: >-
+            ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+            cubic-bezier(x1,y1,x2,y2)
+          name: '--wm-c-shadow-transition'
+          initialValue: 0.4s ease
+          options: null
+  - group:
+      header: ✦ Base of the Tab Bar
+      items:
+        - group:
+            header: '╰ Of the single window mode (Default Toggle: Win + M)'
+            items:
+              - group:
+                  header:  Base
+                  items:
+                    - syntax: <length>
+                      label: ● Height
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-height'
+                      initialValue: 40
+                      initialValueUnit: px
+              - group:
+                  header:  Padding
+                  items:
+                    - syntax: <length>
+                      label: ● Padding Left
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-padding-left'
+                      initialValue: 4
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Padding Right
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-padding-right'
+                      initialValue: 4
+                      initialValueUnit: px
+              - group:
+                  header:  Background
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-background-color'
+                      initialValue: '#222222CC'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-background-color-state'
+                      initialValue: '#222222CC'
+                      options: null
+                    - syntax: <string>
+                      label: ● Graphic
+                      description: Set a image or gradient as a background layer.
+                      tip: >-
+                        ● Image: url('https://example.png')   ● Gradients:
+                        Linear, Radial, Conic >    ❖ Quick Overview - Refer to
+                        CSS Doc: ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ •
+                        linear-gradient(direction, color, color, ...)
+                                                    ❯ direction = 'to top', 'to
+                        right',       'to bottom', 'to left'              •
+                        radial-gradient(shape at pos, color, color, ...)
+                                                    ❯ shape: circle, ellipse
+                                      ❯ pos: 'center', 'top', 'bottom', 'left',
+                            'right'                          •
+                        conic-gradient(from angle at pos, color)  ➔  angle:
+                        '0deg', '45deg', etc
+                      name: '--wm-c-tab-bar-bg-image'
+                      initialValue: none
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Graphic on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-bg-image-state'
+                      initialValue: none
+                      options: null
+                    - group:
+                        header: ❯ Image Focal Position
+                        items:
+                          - syntax: <string>
+                            label: ● Vertical Area of Focus
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-image-pos-vert'
+                            initialValue: 50%
+                            options:
+                              - 0%
+                              - 10%
+                              - 20%
+                              - 30%
+                              - 40%
+                              - 50%
+                              - 60%
+                              - 70%
+                              - 80%
+                              - 90%
+                              - 100%
+                          - syntax: <string>
+                            label: ╰・Area on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-image-pos-vert-state'
+                            initialValue: 50%
+                            options:
+                              - 0%
+                              - 10%
+                              - 20%
+                              - 30%
+                              - 40%
+                              - 50%
+                              - 60%
+                              - 70%
+                              - 80%
+                              - 90%
+                              - 100%
+                          - syntax: <string>
+                            label: ● Horizontal Area of Focus
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-image-pos-hori'
+                            initialValue: 50%
+                            options:
+                              - 0%
+                              - 10%
+                              - 20%
+                              - 30%
+                              - 40%
+                              - 50%
+                              - 60%
+                              - 70%
+                              - 80%
+                              - 90%
+                              - 100%
+                          - syntax: <string>
+                            label: ╰・Area on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-image-pos-hori-state'
+                            initialValue: 50%
+                            options:
+                              - 0%
+                              - 10%
+                              - 20%
+                              - 30%
+                              - 40%
+                              - 50%
+                              - 60%
+                              - 70%
+                              - 80%
+                              - 90%
+                              - 100%
+                    - group:
+                        header: ❯ Filters for the Graphic
+                        items:
+                          - syntax: <number>
+                            label: ● Grayscale
+                            description: null
+                            tip: 0 = none, 1 = grayscale
+                            name: '--wm-c-tab-bar-filter-grayscale'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Grayscale on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-grayscale-state'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ● Brightness
+                            description: null
+                            tip: 0 = dim, 2 = bright
+                            name: '--wm-c-tab-bar-filter-brightness'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ╰・Brightness on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-brightness-state'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ● Contrast
+                            description: null
+                            tip: 0 = none, 2 = high contrast
+                            name: '--wm-c-tab-bar-filter-contrast'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ╰・Contrast on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-contrast-state'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <string>
+                            label: ● Color Hue
+                            description: null
+                            tip: Rotate from 0 to 360 degrees
+                            name: '--wm-c-tab-bar-filter-hue-rotate'
+                            initialValue: 0deg
+                            options: null
+                          - syntax: <string>
+                            label: ╰・Hue on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-hue-rotate-state'
+                            initialValue: 0deg
+                            options: null
+                          - syntax: <number>
+                            label: ● Color Invert
+                            description: null
+                            tip: 0 = none, 1 = inverted
+                            name: '--wm-c-tab-bar-filter-invert'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Invert on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-invert-state'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ● Saturation
+                            description: null
+                            tip: 0 = desaturated, 2 = saturated
+                            name: '--wm-c-tab-bar-filter-saturate'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ╰・Saturation on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-saturate-state'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ● Sepia
+                            description: null
+                            tip: 0 = none, 1 = full sepia
+                            name: '--wm-c-tab-bar-filter-sepia'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Sepia on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-sepia-state'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ● Opacity
+                            description: null
+                            tip: 0 = transparent, 1 = opaque
+                            name: '--wm-c-tab-bar-filter-opacity'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Opacity on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-filter-opacity-state'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+              - group:
+                  header:  Border
+                  items:
+                    - syntax: <length>
+                      label: ● Thickness
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-border-thickness'
+                      initialValue: 3
+                      initialValueUnit: px
+                    - group:
+                        header: ' ❯ Top'
+                        items:
+                          - syntax: <color>
+                            label: ● Color
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-top-border-color'
+                            initialValue: '#0091f8'
+                            options: null
+                          - syntax: <color>
+                            label: ╰・Color on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-top-border-color-state'
+                            initialValue: '#4cc2ff'
+                            options: null
+                          - syntax: <string>
+                            label: ● Style
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-top-border-style'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+                          - syntax: <string>
+                            label: ╰・Style on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-top-border-style-state'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+                    - group:
+                        header: ❯ Bottom
+                        items:
+                          - syntax: <color>
+                            label: ● Color
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-bottom-border-color'
+                            initialValue: '#0091f8'
+                            options: null
+                          - syntax: <color>
+                            label: ╰・Color on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-bottom-border-color-state'
+                            initialValue: '#4cc2ff'
+                            options: null
+                          - syntax: <string>
+                            label: ● Style
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-bottom-border-style'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+                          - syntax: <string>
+                            label: ╰・Style on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-bottom-border-style-state'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+                    - group:
+                        header: ❯ Right
+                        items:
+                          - syntax: <color>
+                            label: ● Color
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-right-border-color'
+                            initialValue: '#0091f8'
+                            options: null
+                          - syntax: <color>
+                            label: ╰・Color on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-right-border-color-state'
+                            initialValue: '#4cc2ff'
+                            options: null
+                          - syntax: <string>
+                            label: ● Style
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-right-border-style'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+                          - syntax: <string>
+                            label: ╰・Style on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-right-border-style-state'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+                    - group:
+                        header: ❯ Left
+                        items:
+                          - syntax: <color>
+                            label: ● Color
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-left-border-color'
+                            initialValue: '#0091f8'
+                            options: null
+                          - syntax: <color>
+                            label: ╰・Color on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-left-border-color-state'
+                            initialValue: '#4cc2ff'
+                            options: null
+                          - syntax: <string>
+                            label: ● Style
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-left-border-style'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+                          - syntax: <string>
+                            label: ╰・Style on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-left-border-style-state'
+                            initialValue: solid
+                            options:
+                              - solid
+                              - dashed
+                              - dotted
+                              - groove
+                              - ridge
+              - group:
+                  header:  Corner Rounding
+                  items:
+                    - syntax: <length>
+                      label: ● Top Left
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-top-left-border-radius'
+                      initialValue: 10
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-top-left-border-radius-state'
+                      initialValue: 10
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Top Right
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-top-right-border-radius'
+                      initialValue: 10
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-top-right-border-radius-state'
+                      initialValue: 10
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Left
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-bottom-left-border-radius'
+                      initialValue: 10
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-bottom-left-border-radius-state'
+                      initialValue: 10
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Right
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-bottom-right-border-radius'
+                      initialValue: 10
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-bottom-right-border-radius-state'
+                      initialValue: 10
+                      initialValueUnit: px
+              - group:
+                  header:  Drop Shadow
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-shadow-color'
+                      initialValue: '#00000000'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-shadow-color-state'
+                      initialValue: '#00000000'
+                      options: null
+                    - syntax: <length>
+                      label: ● Blur
+                      description: null
+                      tip: 0 = sharp, higher = blurred
+                      name: '--wm-c-tab-bar-shadow-blur'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Blur on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-shadow-blur-state'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Radius
+                      description: null
+                      tip: Negative = shrinks, Positive = grows
+                      name: '--wm-c-tab-bar-shadow-spread'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Radius on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-bar-shadow-spread-state'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - group:
+                        header: ' ❯ Position'
+                        items:
+                          - syntax: <length>
+                            label: ● Horizontal Offset
+                            description: null
+                            tip: Negative = left, Positive = right
+                            name: '--wm-c-tab-bar-shadow-x'
+                            initialValue: 0
+                            initialValueUnit: px
+                          - syntax: <length>
+                            label: ╰・Offset on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-shadow-x-state'
+                            initialValue: 0
+                            initialValueUnit: px
+                          - syntax: <length>
+                            label: ● Vertical Offset
+                            description: null
+                            tip: Negative = up, Positive = down
+                            name: '--wm-c-tab-bar-shadow-y'
+                            initialValue: 0
+                            initialValueUnit: px
+                          - syntax: <length>
+                            label: ╰・Offset on Hover
+                            description: null
+                            tip: null
+                            name: '--wm-c-tab-bar-shadow-y-state'
+                            initialValue: 0
+                            initialValueUnit: px
+              - group:
+                  header:  ➔ Transitions
+                  items:
+                    - syntax: <string>
+                      label: ● Background Color
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--wm-c-tab-bar-background-color-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Background Graphic
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--wm-c-tab-bar-background-image-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Graphic Filters
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--wm-c-tab-bar-filter-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Border Color
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--wm-c-tab-bar-border-color-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Corner Rounding
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--wm-c-tab-bar-border-radius-transition'
+                      initialValue: 1.0s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Drop Shadow
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--wm-c-tab-bar-shadow-transition'
+                      initialValue: 0.4s ease
+                      options: null
+  - group:
+      header: ✦ Base of the Tabs
+      items:
+        - group:
+            header:  Padding
+            items:
+              - syntax: <length>
+                label: ● Top
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-padding-top'
+                initialValue: 0
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-padding-bottom'
+                initialValue: 0
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Left
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-padding-left'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Right
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-padding-right'
+                initialValue: 6
+                initialValueUnit: px
+        - group:
+            header:  Background
+            items:
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-background-color'
+                initialValue: '#3a3a3b'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-background-color-state'
+                initialValue: '#3e3d3d'
+                options: null
+              - syntax: <color>
+                label: ╰・Color when Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-background-color-active'
+                initialValue: '#0091f8'
+                options: null
+              - syntax: <string>
+                label: ● Graphic
+                description: Set a image or gradient as a background layer.
+                tip: >-
+                  ● Image: url('https://example.png')   ● Gradients: Linear,
+                  Radial, Conic >    ❖ Quick Overview - Refer to CSS Doc:
+                  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ • linear-gradient(direction,
+                  color, color, ...)                             ❯ direction =
+                  'to top', 'to right',       'to bottom', 'to left'
+                               • radial-gradient(shape at pos, color, color,
+                  ...)                             ❯ shape: circle, ellipse
+                                ❯ pos: 'center', 'top', 'bottom', 'left',    
+                  'right'                          • conic-gradient(from angle
+                  at pos, color)  ➔  angle: '0deg', '45deg', etc
+                name: '--wm-c-tab-item-bg-image'
+                initialValue: none
+                options: null
+              - syntax: <string>
+                label: ╰・Graphic on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bg-image-state'
+                initialValue: none
+                options: null
+              - syntax: <string>
+                label: ╰・Graphic of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bg-image-active'
+                initialValue: none
+                options: null
+              - group:
+                  header: ❯ Image Focal Position
+                  items:
+                    - syntax: <string>
+                      label: ● Vertical Area of Focus
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-image-pos-vert'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - syntax: <string>
+                      label: ╰・Area on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-image-pos-vert-state'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - syntax: <string>
+                      label: ╰・Area when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-image-pos-vert-active'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - syntax: <string>
+                      label: ● Horizontal Area of Focus
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-image-pos-hori'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - syntax: <string>
+                      label: ╰・Area on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-image-pos-hori-state'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - syntax: <string>
+                      label: ╰・Area when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-image-pos-hori-active'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+              - group:
+                  header: ❯ Filters for the Graphic
+                  items:
+                    - syntax: <number>
+                      label: ● Grayscale
+                      description: null
+                      tip: 0 = none, 1 = grayscale
+                      name: '--wm-c-tab-item-filter-grayscale'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Grayscale on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-grayscale-state'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Grayscale of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-grayscale-active'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Brightness
+                      description: null
+                      tip: 0 = dim, 2 = bright
+                      name: '--wm-c-tab-item-filter-brightness'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Brightness on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-brightness-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Brightness of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-brightness-active'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Contrast
+                      description: null
+                      tip: 0 = none, 2 = high contrast
+                      name: '--wm-c-tab-item-filter-contrast'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Contrast on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-contrast-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Contrast of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-contrast-active'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <string>
+                      label: ● Color Hue
+                      description: null
+                      tip: Rotate from 0 to 360 degrees
+                      name: '--wm-c-tab-item-filter-hue-rotate'
+                      initialValue: 0deg
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Hue on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-hue-rotate-state'
+                      initialValue: 0deg
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Hue of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-hue-rotate-active'
+                      initialValue: 0deg
+                      options: null
+                    - syntax: <number>
+                      label: ● Color Invert
+                      description: null
+                      tip: 0 = none, 1 = inverted
+                      name: '--wm-c-tab-item-filter-invert'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Invert on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-invert-state'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Invert of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-invert-active'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Saturation
+                      description: null
+                      tip: 0 = desaturated, 2 = saturated
+                      name: '--wm-c-tab-item-filter-saturate'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Saturation on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-saturate-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Saturation of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-saturate-active'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Sepia
+                      description: null
+                      tip: 0 = none, 1 = full sepia
+                      name: '--wm-c-tab-item-filter-sepia'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Sepia on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-sepia-state'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Sepia of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-sepia-active'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Opacity
+                      description: null
+                      tip: 0 = transparent, 1 = opaque
+                      name: '--wm-c-tab-item-filter-opacity'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Opacity on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-opacity-state'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Opacity of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-filter-opacity-active'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+        - group:
+            header:  Border
+            items:
+              - syntax: <length>
+                label: ● Width
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-border-width'
+                initialValue: 2
+                initialValueUnit: px
+              - group:
+                  header: ❯ Top
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-top-border-color'
+                      initialValue: '#2e2e2e'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-top-border-color-state'
+                      initialValue: '#363636'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-top-border-color-active'
+                      initialValue: '#00b4ff'
+                      options: null
+                    - syntax: <string>
+                      label: ● Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-top-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-top-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-top-border-style-active'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+              - group:
+                  header: ❯ Bottom
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-bottom-border-color'
+                      initialValue: '#2e2e2e'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-bottom-border-color-state'
+                      initialValue: '#363636'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-bottom-border-color-active'
+                      initialValue: '#00b4ff'
+                      options: null
+                    - syntax: <string>
+                      label: ● Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-bottom-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-bottom-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-bottom-border-style-active'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+              - group:
+                  header: ❯ Right
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-right-border-color'
+                      initialValue: '#2e2e2e'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-right-border-color-state'
+                      initialValue: '#363636'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-right-border-color-active'
+                      initialValue: '#00b4ff'
+                      options: null
+                    - syntax: <string>
+                      label: ● Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-right-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-right-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-right-border-style-active'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+              - group:
+                  header: ❯ Left
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-left-border-color'
+                      initialValue: '#2e2e2e'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-left-border-color-state'
+                      initialValue: '#363636'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-left-border-color-active'
+                      initialValue: '#00b4ff'
+                      options: null
+                    - syntax: <string>
+                      label: ● Style
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-left-border-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-left-border-style-state'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label: ╰・Style of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-left-border-style-active'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+        - group:
+            header:  Corner Rounding
+            items:
+              - syntax: <length>
+                label: ● Top Left
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-top-left-border-radius'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-top-left-border-radius-state'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-top-left-border-radius-active'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Top Right
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-top-right-border-radius'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-top-right-border-radius-state'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-top-right-border-radius-active'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Left
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bottom-left-border-radius'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bottom-left-border-radius-state'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bottom-left-border-radius-active'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Right
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bottom-right-border-radius'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bottom-right-border-radius-state'
+                initialValue: 6
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-bottom-right-border-radius-active'
+                initialValue: 6
+                initialValueUnit: px
+        - group:
+            header:  Drop Shadow
+            items:
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-shadow-color'
+                initialValue: '#00000080'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-shadow-color-state'
+                initialValue: '#00000080'
+                options: null
+              - syntax: <color>
+                label: ╰・Color of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-shadow-color-active'
+                initialValue: '#00000080'
+                options: null
+              - syntax: <length>
+                label: ● Blur
+                description: null
+                tip: 0 = sharp, higher = blurred
+                name: '--wm-c-tab-item-shadow-blur'
+                initialValue: 3
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Blur on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-shadow-blur-state'
+                initialValue: 3
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Blur of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-shadow-blur-active'
+                initialValue: 3
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Radius
+                description: null
+                tip: Negative = shrinks, Positive = grows
+                name: '--wm-c-tab-item-shadow-spread'
+                initialValue: 0
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Radius on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-shadow-spread-state'
+                initialValue: 0
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Radius of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-item-shadow-spread-active'
+                initialValue: 0
+                initialValueUnit: px
+              - group:
+                  header: ❯ Position
+                  items:
+                    - syntax: <length>
+                      label: ● Horizontal Offset
+                      description: null
+                      tip: Negative = left, Positive = right
+                      name: '--wm-c-tab-item-shadow-x'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-shadow-x-state'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-shadow-x-active'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Vertical Offset
+                      description: null
+                      tip: Negative = up, Positive = down
+                      name: '--wm-c-tab-item-shadow-y'
+                      initialValue: 2
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-shadow-y-state'
+                      initialValue: 2
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset of Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-item-shadow-y-active'
+                      initialValue: 2
+                      initialValueUnit: px
+        - group:
+            header:  ➔ Transitions
+            items:
+              - syntax: <string>
+                label: ● Background Color
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-item-background-color-transition'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Background Graphic
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-item-background-image-transition'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Graphic Filters
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-item-filter-transition'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Border Color
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-item-border-color-transition'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Corner Rounding
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-item-border-radius-transition'
+                initialValue: 1.0s ease
+                options: null
+              - syntax: <string>
+                label: ● Drop Shadow
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-item-shadow-transition'
+                initialValue: 0.4s ease
+                options: null
+  - group:
+      header: ✦ Tab Title
+      items:
+        - group:
+            header:  Base
+            items:
+              - syntax: <length>
+                label: ● Maximum Length
+                description: null
+                tip: null
+                name: '--wm-c-tab-title-max-width'
+                initialValue: 120
+                initialValueUnit: px
+        - group:
+            header:  Font
+            items:
+              - group:
+                  header: ╰ All fonts installed on your system are useable.
+                  items:
+                    - syntax: <string>
+                      label: >-
+                        Font List > Replace the below field with full name (Ex:
+                        Comic Sans MS)
+                      description: null
+                      tip: null
+                      name: '--teol-sodfgt-nuths-fs'
+                      initialValue: >-
+                        https://support.microsoft.com/en-us/windows/manage-fonts-in-windows-f12d0657-2fc8-7613-c76f-88d043b334b8
+                      options: null
+                    - syntax: <string>
+                      label: ● Name
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-font'
+                      initialValue: inherit
+                      options: null
+                    - syntax: <length>
+                      label: ● Size
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-font-size'
+                      initialValue: 0.85
+                      initialValueUnit: rem
+                    - syntax: <number>
+                      label: ╰・Letter Spacing
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-letter-spacing'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                        - 2.1
+                        - 2.2
+                        - 2.3
+                        - 2.4
+                        - 2.5
+                        - 2.6
+                        - 2.7
+                        - 2.8
+                        - 2.9
+                        - 3
+                        - 3.1
+                        - 3.2
+                        - 3.3
+                        - 3.4
+                        - 3.5
+                        - 3.6
+                        - 3.7
+                        - 3.8
+                        - 3.9
+                        - 4
+                    - syntax: <number>
+                      label: ╰・Line Thickness
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-font-weight'
+                      initialValue: 600
+                      options:
+                        - 100
+                        - 200
+                        - 300
+                        - 400
+                        - 500
+                        - 600
+                        - 700
+                        - 800
+                        - 900
+                    - syntax: <number>
+                      label:   ╰・Thickness on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-font-weight-state'
+                      initialValue: 600
+                      options:
+                        - 100
+                        - 200
+                        - 300
+                        - 400
+                        - 500
+                        - 600
+                        - 700
+                        - 800
+                        - 900
+                    - syntax: <number>
+                      label:   ╰・Thickness when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-font-weight-active'
+                      initialValue: 600
+                      options:
+                        - 100
+                        - 200
+                        - 300
+                        - 400
+                        - 500
+                        - 600
+                        - 700
+                        - 800
+                        - 900
+              - group:
+                  header:  Styling
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-color'
+                      initialValue: '#cccccc'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-color-state'
+                      initialValue: '#ffffff'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-color-active'
+                      initialValue: '#ffffff'
+                      options: null
+                    - syntax: <string>
+                      label: ● State
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-style'
+                      initialValue: normal
+                      options:
+                        - normal
+                        - italic
+                    - syntax: <string>
+                      label: ╰・State on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-style-state'
+                      initialValue: normal
+                      options:
+                        - normal
+                        - italic
+                    - syntax: <string>
+                      label: ╰・State when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-style-active'
+                      initialValue: normal
+                      options:
+                        - normal
+                        - italic
+                    - syntax: <string>
+                      label: ● Case
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-case'
+                      initialValue: none
+                      options:
+                        - none
+                        - uppercase
+                        - lowercase
+                        - capitalize
+                    - syntax: <string>
+                      label: ╰・Case on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-case-state'
+                      initialValue: none
+                      options:
+                        - none
+                        - uppercase
+                        - lowercase
+                        - capitalize
+                    - syntax: <string>
+                      label: ╰・Case when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-case-active'
+                      initialValue: none
+                      options:
+                        - none
+                        - uppercase
+                        - lowercase
+                        - capitalize
+        - group:
+            header:  Drop Shadow
+            items:
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--wm-c-tab-title-shadow-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-title-shadow-color-state'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color when Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-title-shadow-color-active'
+                initialValue: '#00000080'
+                options: null
+              - syntax: <length>
+                label: ● Blur
+                description: null
+                tip: 0 = sharp, higher = blurred
+                name: '--wm-c-tab-title-shadow-blur'
+                initialValue: 0
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Blur on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-title-shadow-blur-state'
+                initialValue: 0
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Blur when Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-title-shadow-blur-active'
+                initialValue: 3
+                initialValueUnit: px
+              - group:
+                  header: ❯ Position
+                  items:
+                    - syntax: <length>
+                      label: ● Horizontal Offset
+                      description: null
+                      tip: Negative = left, Positive = right
+                      name: '--wm-c-tab-title-shadow-x'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-shadow-x-state'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-shadow-x-active'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Vertical Offset
+                      description: null
+                      tip: Negative = up, Positive = down
+                      name: '--wm-c-tab-title-shadow-y'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset on Hover
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-shadow-y-state'
+                      initialValue: 0
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Offset when Active
+                      description: null
+                      tip: null
+                      name: '--wm-c-tab-title-shadow-y-active'
+                      initialValue: 2
+                      initialValueUnit: px
+        - group:
+            header:  ➔ Transitions
+            items:
+              - syntax: <string>
+                label: ● Text Color
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-title-color-transition'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Drop Shadow
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-title-shadow-transition'
+                initialValue: 0.4s ease
+                options: null
+  - group:
+      header: ✦ Tab Icon
+      items:
+        - group:
+            header:  Base
+            items:
+              - syntax: <length>
+                label: ● Size
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-size'
+                initialValue: 1
+                initialValueUnit: rem
+        - group:
+            header:  Filters
+            items:
+              - syntax: <number>
+                label: ● Grayscale
+                description: null
+                tip: 0 = none, 1 = grayscale
+                name: '--wm-c-tab-icon-filter-grayscale'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Grayscale on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-grayscale-state'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Grayscale of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-grayscale-active'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ● Brightness
+                description: null
+                tip: 0 = dim, 2 = bright
+                name: '--wm-c-tab-icon-filter-brightness'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ╰・Brightness on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-brightness-state'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ╰・Brightness of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-brightness-active'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ● Contrast
+                description: null
+                tip: 0 = none, 2 = high contrast
+                name: '--wm-c-tab-icon-filter-contrast'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ╰・Contrast on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-contrast-state'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ╰・Contrast of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-contrast-active'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <string>
+                label: ● Color Hue
+                description: null
+                tip: Rotate from 0 to 360 degrees
+                name: '--wm-c-tab-icon-filter-hue-rotate'
+                initialValue: 0deg
+                options: null
+              - syntax: <string>
+                label: ╰・Hue on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-hue-rotate-state'
+                initialValue: 0deg
+                options: null
+              - syntax: <string>
+                label: ╰・Hue of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-hue-rotate-active'
+                initialValue: 0deg
+                options: null
+              - syntax: <number>
+                label: ● Color Invert
+                description: null
+                tip: 0 = none, 1 = inverted
+                name: '--wm-c-tab-icon-filter-invert'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Invert on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-invert-state'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Invert of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-invert-active'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ● Saturation
+                description: null
+                tip: 0 = desaturated, 2 = saturated
+                name: '--wm-c-tab-icon-filter-saturate'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ╰・Saturation on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-saturate-state'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ╰・Saturation of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-saturate-active'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+                  - 1.1
+                  - 1.2
+                  - 1.3
+                  - 1.4
+                  - 1.5
+                  - 1.6
+                  - 1.7
+                  - 1.8
+                  - 1.9
+                  - 2
+              - syntax: <number>
+                label: ● Sepia
+                description: null
+                tip: 0 = none, 1 = full sepia
+                name: '--wm-c-tab-icon-filter-sepia'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Sepia on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-sepia-state'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Sepia of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-sepia-active'
+                initialValue: 0
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ● Opacity
+                description: null
+                tip: 0 = transparent, 1 = opaque
+                name: '--wm-c-tab-icon-filter-opacity'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Opacity on Hover
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-opacity-state'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+              - syntax: <number>
+                label: ╰・Opacity of Active
+                description: null
+                tip: null
+                name: '--wm-c-tab-icon-filter-opacity-active'
+                initialValue: 1
+                options:
+                  - 0
+                  - 0.1
+                  - 0.2
+                  - 0.3
+                  - 0.4
+                  - 0.5
+                  - 0.6
+                  - 0.7
+                  - 0.8
+                  - 0.9
+                  - 1
+        - group:
+            header:  ➔ Transitions
+            items:
+              - syntax: <string>
+                label: ● Filters
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--wm-c-tab-icon-filter-transition'
+                initialValue: 0.4s ease
+                options: null
+  - group:
+      header: ✦ Tab Spacing
+      items:
+        - syntax: <length>
+          label: ● Gap Between Tabs
+          description: null
+          tip: null
+          name: '--wm-c-gap-btw-tabs'
+          initialValue: 4
+          initialValueUnit: px
+        - syntax: <length>
+          label: ● Icon & Title Distance
+          description: null
+          tip: null
+          name: '--wm-c-tab-item-gap'
+          initialValue: 5
+          initialValueUnit: px
+styles:
+  '@seelen/window-manager': |
+    .wm-leaf {
+      &.wm-leaf-with-borders {
+        position: relative;
+        /* --- */
+        border-style:
+          var(--wm-c-top-border-style, solid)
+          var(--wm-c-right-border-style, solid)
+          var(--wm-c-bottom-border-style, solid)
+          var(--wm-c-left-border-style, solid);
+        border-color:
+          var(--wm-c-top-border-color, #0091F8)
+          var(--wm-c-right-border-color, #0091F8)
+          var(--wm-c-bottom-border-color, #0091F8)
+          var(--wm-c-left-border-color, #0091F8);
+        border-radius:
+          var(--wm-c-top-left-border-radius, 10px)
+          var(--wm-c-top-right-border-radius, 10px)
+          var(--wm-c-bottom-right-border-radius, 10px)
+          var(--wm-c-bottom-left-border-radius, 10px) !important;
+        /* --- */
+        box-shadow:
+          var(--wm-c-shadow-x, 0px)
+          var(--wm-c-shadow-y, 0px)
+          var(--wm-c-shadow-blur, 0px)
+          var(--wm-c-shadow-spread, 0px)
+          var(--wm-c-shadow-color, #00000000);
+        /* --- */
+        transition:
+          border-radius var(--wm-c-border-radius-transition, 1.0s ease),
+          border-color var(--wm-c-border-color-transition, 0.4s ease),
+          box-shadow var(--wm-c-shadow-transition, 0.4s ease);
+
+        /* Rounded Border Image */
+        &::before,
+        &::after {
+          content: '';
+          position: absolute;
+          background-size: cover;
+          background-repeat: repeat;
+          inset: var(--wm-c-border-image-dist-from-win-state, -3px);
+          /* --- */
+          border-style: solid;
+          border-width: var(--config-border-width, 3px);
+          border-color: transparent !important;
+          /* --- */
+          -webkit-mask:
+            linear-gradient(#fff 0 0) padding-box,
+            linear-gradient(#fff 0 0);
+          mask-composite: exclude;
+          /* --- */
+          transition:
+            opacity var(--wm-c-border-image-background-image-transition, 0.4s ease),
+            filter var(--wm-c-border-image-filter-transition, 0.4s ease);
+        }
+
+        &::before {
+          opacity: 1;
+          background-position:
+            var(--wm-c-border-image-pos-hori, 50%)
+            var(--wm-c-border-image-pos-vert, 50%);
+          background-image: var(--wm-c-border-image, none);
+          /* --- */
+          border-radius:
+            var(--wm-c-top-left-border-radius, 10px)
+            var(--wm-c-top-right-border-radius, 10px)
+            var(--wm-c-bottom-right-border-radius, 10px)
+            var(--wm-c-bottom-left-border-radius, 10px);
+          /* --- */
+          filter:
+            brightness(var(--wm-c-border-image-filter-brightness, 1))
+            contrast(var(--wm-c-border-image-filter-contrast, 1))
+            grayscale(var(--wm-c-border-image-filter-grayscale, 0))
+            hue-rotate(var(--wm-c-border-image-filter-hue-rotate, 0deg))
+            invert(var(--wm-c-border-image-filter-invert, 0))
+            opacity(var(--wm-c-border-image-filter-opacity, 1))
+            saturate(var(--wm-c-border-image-filter-saturate, 1))
+            sepia(var(--wm-c-border-image-filter-sepia, 0));
+        }
+
+        &::after {
+          opacity: 0;
+          background-position:
+            var(--wm-c-border-image-pos-hori-state, 50%)
+            var(--wm-c-border-image-pos-vert-state, 50%);
+          background-image: var(--wm-c-border-image-state, none);
+          /* --- */
+          border-radius:
+            var(--wm-c-top-left-border-radius-state, 10px)
+            var(--wm-c-top-right-border-radius-state, 10px)
+            var(--wm-c-bottom-right-border-radius-state, 10px)
+            var(--wm-c-bottom-left-border-radius-state, 10px);
+          filter:
+            brightness(var(--wm-c-border-image-filter-brightness-state, 1))
+            contrast(var(--wm-c-border-image-filter-contrast-state, 1))
+            grayscale(var(--wm-c-border-image-filter-grayscale-state, 0))
+            hue-rotate(var(--wm-c-border-image-filter-hue-rotate-state, 0deg))
+            invert(var(--wm-c-border-image-filter-invert-state, 0))
+            opacity(var(--wm-c-border-image-filter-opacity-state, 1))
+            saturate(var(--wm-c-border-image-filter-saturate-state, 1))
+            sepia(var(--wm-c-border-image-filter-sepia-state, 0));
+        }
+
+        /* Side note: "On Hover" adjustments doesn't seem possible */
+        &.wm-leaf-focused {
+          &::before {
+            opacity: 0;
+          }
+          &::after {
+            opacity: 1;
+          }
+          border-style:
+            var(--wm-c-top-border-style-state, solid)
+            var(--wm-c-right-border-style-state, solid)
+            var(--wm-c-bottom-border-style-state, solid)
+            var(--wm-c-left-border-style-state, solid);
+          border-color:
+            var(--wm-c-top-border-color-state, #4CC2FF)
+            var(--wm-c-right-border-color-state, #4CC2FF)
+            var(--wm-c-bottom-border-color-state, #4CC2FF)
+            var(--wm-c-left-border-color-state, #4CC2FF);
+          border-radius:
+            var(--wm-c-top-left-border-radius-state, 10px)
+            var(--wm-c-top-right-border-radius-state, 10px)
+            var(--wm-c-bottom-right-border-radius-state, 10px)
+            var(--wm-c-bottom-left-border-radius-state, 10px) !important;
+          /* --- */
+          box-shadow:
+            var(--wm-c-shadow-x-state, 0px)
+            var(--wm-c-shadow-y-state, 2px)
+            var(--wm-c-shadow-blur-state, 3px)
+            var(--wm-c-shadow-spread-state, 0px)
+            var(--wm-c-shadow-color-state, #00000080);
+        }
+      }
+    }
+
+    .wm-stack {
+      .wm-stack-bar {
+        overflow: hidden;
+        position: relative;
+        /* --- */
+        height: var(--wm-c-tab-bar-height, 40px);
+        padding: 0 var(--wm-c-tab-bar-padding-right, 4px) 0 var(--wm-c-tab-bar-padding-left, 4px);
+        gap: var(--wm-c-gap-btw-tabs, 4px);
+        /* --- */
+        background-color: var(--wm-c-tab-bar-background-color, #222222CC);
+        border-width: var(--wm-c-tab-bar-border-thickness, 3px);
+        /* --- */
+        border-style:
+          var(--wm-c-tab-bar-top-border-style, solid)
+          var(--wm-c-tab-bar-right-border-style, solid)
+          var(--wm-c-tab-bar-bottom-border-style, solid)
+          var(--wm-c-tab-bar-left-border-style, solid);
+        border-color:
+          var(--wm-c-tab-bar-top-border-color, #0091F8)
+          var(--wm-c-tab-bar-right-border-color, #0091F8)
+          var(--wm-c-tab-bar-bottom-border-color, #0091F8)
+          var(--wm-c-tab-bar-left-border-color, #0091F8);
+        border-radius:
+          var(--wm-c-tab-bar-top-left-border-radius, 10px)
+          var(--wm-c-tab-bar-top-right-border-radius, 10px)
+          var(--wm-c-tab-bar-bottom-right-border-radius, 10px)
+          var(--wm-c-tab-bar-bottom-left-border-radius, 10px);
+        /* --- */
+        box-shadow:
+          var(--wm-c-tab-bar-shadow-x, 0px)
+          var(--wm-c-tab-bar-shadow-y, 0px)
+          var(--wm-c-tab-bar-shadow-blur, 0px)
+          var(--wm-c-tab-bar-shadow-spread, 0px)
+          var(--wm-c-tab-bar-shadow-color, #00000000);
+        /* --- */
+        transition:
+          border-radius var(--wm-c-tab-bar-border-radius-transition, 1.0s ease),
+          background-color var(--wm-c-tab-bar-background-color-transition, 0.4s ease),
+          border-color var(--wm-c-tab-bar-border-color-transition, 0.4s ease),
+          box-shadow var(--wm-c-tab-bar-shadow-transition, 0.4s ease);
+
+        /* Image Layer */
+        &::before,
+        &::after {
+          content: '';
+          position: absolute;
+          background-size: cover;
+          background-repeat: no-repeat;
+          inset: 0;
+          /* --- */
+          transition:
+            opacity var(--wm-c-tab-bar-background-image-transition, 0.4s ease),
+            filter var(--wm-c-tab-bar-filter-transition, 0.4s ease);
+        }
+
+        &::before {
+          opacity: 1;
+          background-position:
+            var(--wm-c-tab-bar-image-pos-hori, 50%)
+            var(--wm-c-tab-bar-image-pos-vert, 50%);
+          background-image: var(--wm-c-tab-bar-bg-image, none);
+          /* --- */
+          filter:
+            brightness(var(--wm-c-tab-bar-filter-brightness, 1))
+            contrast(var(--wm-c-tab-bar-filter-contrast, 1))
+            grayscale(var(--wm-c-tab-bar-filter-grayscale, 0))
+            hue-rotate(var(--wm-c-tab-bar-filter-hue-rotate, 0deg))
+            invert(var(--wm-c-tab-bar-filter-invert, 0))
+            opacity(var(--wm-c-tab-bar-filter-opacity, 1))
+            saturate(var(--wm-c-tab-bar-filter-saturate, 1))
+            sepia(var(--wm-c-tab-bar-filter-sepia, 0));
+        }
+
+        &::after {
+          opacity: 0;
+          background-position:
+            var(--wm-c-tab-bar-image-pos-hori-state, 50%)
+            var(--wm-c-tab-bar-image-pos-vert-state, 50%);
+          background-image: var(--wm-c-tab-bar-bg-image-state, none);
+          /* --- */
+          filter:
+            brightness(var(--wm-c-tab-bar-filter-brightness-state, 1))
+            contrast(var(--wm-c-tab-bar-filter-contrast-state, 1))
+            grayscale(var(--wm-c-tab-bar-filter-grayscale-state, 0))
+            hue-rotate(var(--wm-c-tab-bar-filter-hue-rotate-state, 0deg))
+            invert(var(--wm-c-tab-bar-filter-invert-state, 0))
+            opacity(var(--wm-c-tab-bar-filter-opacity-state, 1))
+            saturate(var(--wm-c-tab-bar-filter-saturate-state, 1))
+            sepia(var(--wm-c-tab-bar-filter-sepia-state, 0));
+        }
+
+        /* Ensure tabs stay top level */
+        > * {
+          position: relative;
+          z-index: 2;
+        }
+
+        &:hover {
+          &::before {
+            opacity: 0;
+          }
+          &::after {
+            opacity: 1;
+          }
+          background-color: var(--wm-c-tab-bar-background-color-state, #222222CC);
+          /* --- */
+          border-style:
+            var(--wm-c-tab-bar-top-border-style-state, solid)
+            var(--wm-c-tab-bar-right-border-style-state, solid)
+            var(--wm-c-tab-bar-bottom-border-style-state, solid)
+            var(--wm-c-tab-bar-left-border-style-state, solid);
+          border-color:
+            var(--wm-c-tab-bar-top-border-color-state, #4CC2FF)
+            var(--wm-c-tab-bar-right-border-color-state, #4CC2FF)
+            var(--wm-c-tab-bar-bottom-border-color-state, #4CC2FF)
+            var(--wm-c-tab-bar-left-border-color-state, #4CC2FF);
+          border-radius:
+            var(--wm-c-tab-bar-top-left-border-radius-state, 10px)
+            var(--wm-c-tab-bar-top-right-border-radius-state, 10px)
+            var(--wm-c-tab-bar-bottom-right-border-radius-state, 10px)
+            var(--wm-c-tab-bar-bottom-left-border-radius-state, 10px);
+          /* --- */
+          box-shadow:
+            var(--wm-c-tab-bar-shadow-x-state, 0px)
+            var(--wm-c-tab-bar-shadow-y-state, 0px)
+            var(--wm-c-tab-bar-shadow-blur-state, 0px)
+            var(--wm-c-tab-bar-shadow-spread-state, 0px)
+            var(--wm-c-tab-bar-shadow-color-state, #00000000);
+        }
+
+        .wm-stack-bar-item {
+          overflow: hidden;
+          position: relative;
+          gap: var(--wm-c-tab-item-gap, 5px);
+          padding:
+            var(--wm-c-tab-item-padding-top, 0px)
+            var(--wm-c-tab-item-padding-right, 6px)
+            var(--wm-c-tab-item-padding-bottom, 0px)
+            var(--wm-c-tab-item-padding-left, 6px);
+          /* --- */
+          background-color: var(--wm-c-tab-item-background-color, #3a3a3b);
+          border-width: var(--wm-c-tab-item-border-width, 2px);
+          /* --- */
+          border-style:
+            var(--wm-c-tab-item-top-border-style, solid)
+            var(--wm-c-tab-item-right-border-style, solid)
+            var(--wm-c-tab-item-bottom-border-style, solid)
+            var(--wm-c-tab-item-left-border-style, solid);
+          border-color:
+            var(--wm-c-tab-item-top-border-color, #2e2e2e)
+            var(--wm-c-tab-item-right-border-color, #2e2e2e)
+            var(--wm-c-tab-item-bottom-border-color, #2e2e2e)
+            var(--wm-c-tab-item-left-border-color, #2e2e2e);
+          border-radius:
+            var(--wm-c-tab-item-top-left-border-radius, 6px)
+            var(--wm-c-tab-item-top-right-border-radius, 6px)
+            var(--wm-c-tab-item-bottom-right-border-radius, 6px)
+            var(--wm-c-tab-item-bottom-left-border-radius, 6px);
+          /* --- */
+          box-shadow:
+            var(--wm-c-tab-item-shadow-x, 0px)
+            var(--wm-c-tab-item-shadow-y, 2px)
+            var(--wm-c-tab-item-shadow-blur, 3px)
+            var(--wm-c-tab-item-shadow-spread, 0px)
+            var(--wm-c-tab-item-shadow-color, #00000080);
+          /* --- */
+          transition:
+            background-color var(--wm-c-tab-item-background-color-transition, 0.4s ease),
+            border-color var(--wm-c-tab-item-border-color-transition, 0.4s ease),
+            border-radius var(--wm-c-tab-item-border-radius-transition, 1.0s ease),
+            box-shadow var(--wm-c-tab-item-shadow-transition, 0.4s ease);
+
+          &::before,
+          &::after {
+            content: "";
+            position: absolute;
+            background-size: cover;
+            background-repeat: no-repeat;
+            inset: 0;
+            /* --- */
+            transition:
+              opacity var(--wm-c-tab-item-background-image-transition, 0.4s ease),
+              filter var(--wm-c-tab-item-filter-transition, 0.4s ease);
+          }
+
+          &::before {
+            opacity: 1;
+            background-position:
+              var(--wm-c-tab-item-image-pos-hori, 50%)
+              var(--wm-c-tab-item-image-pos-vert, 50%);
+            background-image: var(--wm-c-tab-item-bg-image, none);
+            /* --- */
+            filter:
+              brightness(var(--wm-c-tab-item-filter-brightness, 1))
+              contrast(var(--wm-c-tab-item-filter-contrast, 1))
+              grayscale(var(--wm-c-tab-item-filter-grayscale, 0))
+              hue-rotate(var(--wm-c-tab-item-filter-hue-rotate, 0deg))
+              invert(var(--wm-c-tab-item-filter-invert, 0))
+              opacity(var(--wm-c-tab-item-filter-opacity, 1))
+              saturate(var(--wm-c-tab-item-filter-saturate, 1))
+              sepia(var(--wm-c-tab-item-filter-sepia, 0));
+          }
+
+          &::after {
+            opacity: 0;
+            background-position:
+              var(--wm-c-tab-item-image-pos-hori-state, 50%)
+              var(--wm-c-tab-item-image-pos-vert-state, 50%);
+            background-image: var(--wm-c-tab-item-bg-image-state, none);
+            /* --- */
+            filter:
+              brightness(var(--wm-c-tab-item-filter-brightness-state, 1))
+              contrast(var(--wm-c-tab-item-filter-contrast-state, 1))
+              grayscale(var(--wm-c-tab-item-filter-grayscale-state, 0))
+              hue-rotate(var(--wm-c-tab-item-filter-hue-rotate-state, 0deg))
+              invert(var(--wm-c-tab-item-filter-invert-state, 0))
+              opacity(var(--wm-c-tab-item-filter-opacity-state, 1))
+              saturate(var(--wm-c-tab-item-filter-saturate-state, 1))
+              sepia(var(--wm-c-tab-item-filter-sepia-state, 0));
+          }
+
+          > * {
+            position: relative;
+            z-index: 2;
+          }
+
+          .wm-stack-bar-item-icon {
+            width: var(--wm-c-tab-icon-size, 1rem);
+            height: var(--wm-c-tab-icon-size, 1rem);
+            /* --- */
+            filter:
+              brightness(var(--wm-c-tab-icon-filter-brightness, 1))
+              contrast(var(--wm-c-tab-icon-filter-contrast, 1))
+              grayscale(var(--wm-c-tab-icon-filter-grayscale, 0))
+              hue-rotate(var(--wm-c-tab-icon-filter-hue-rotate, 0deg))
+              invert(var(--wm-c-tab-icon-filter-invert, 0))
+              opacity(var(--wm-c-tab-icon-filter-opacity, 1))
+              saturate(var(--wm-c-tab-icon-filter-saturate, 1))
+              sepia(var(--wm-c-tab-icon-filter-sepia, 0));
+            /* --- */
+            transition:
+              filter var(--wm-c-tab-icon-filter-transition, 0.4s ease);
+          }
+
+          .wm-stack-bar-item-title {
+            max-width: var(--wm-c-tab-title-max-width, 120px);
+            font-family: var(--wm-c-tab-title-font, inherit);
+            font-size: var(--wm-c-tab-title-font-size, 0.85rem);
+            letter-spacing: calc(var(--wm-c-tab-title-letter-spacing, 0) * 1px);
+            /* --- */
+            color: var(--wm-c-tab-title-color, #cccccc);
+            /* --- */
+            font-weight: var(--wm-c-tab-title-font-weight, 600);
+            text-transform: var(--wm-c-tab-title-case, none);
+            font-style: var(--wm-c-tab-title-style, normal);
+            /* --- */
+            text-shadow:
+              var(--wm-c-tab-title-shadow-x, 0px)
+              var(--wm-c-tab-title-shadow-y, 0px)
+              var(--wm-c-tab-title-shadow-blur, 0px)
+              var(--wm-c-tab-title-shadow-color, #00000000);
+            /* --- */
+            transition:
+              color var(--wm-c-tab-title-color-transition, 0.4s ease),
+              text-shadow var(--wm-c-tab-title-shadow-transition, 0.4s ease);
+          }
+
+          &:hover {
+            &::before {
+              opacity: 0;
+            }
+            &::after {
+              opacity: 1;
+            }
+            background-color: var(--wm-c-tab-item-background-color-state, #3e3d3d);
+            /* --- */
+            border-style:
+              var(--wm-c-tab-item-top-border-style-state, solid)
+              var(--wm-c-tab-item-right-border-style-state, solid)
+              var(--wm-c-tab-item-bottom-border-style-state, solid)
+              var(--wm-c-tab-item-left-border-style-state, solid);
+            border-color:
+              var(--wm-c-tab-item-top-border-color-state, #363636)
+              var(--wm-c-tab-item-right-border-color-state, #363636)
+              var(--wm-c-tab-item-bottom-border-color-state, #363636)
+              var(--wm-c-tab-item-left-border-color-state, #363636);
+            border-radius:
+              var(--wm-c-tab-item-top-left-border-radius-state, 6px)
+              var(--wm-c-tab-item-top-right-border-radius-state, 6px)
+              var(--wm-c-tab-item-bottom-right-border-radius-state, 6px)
+              var(--wm-c-tab-item-bottom-left-border-radius-state, 6px);
+            box-shadow:
+              var(--wm-c-tab-item-shadow-x-state, 0px)
+              var(--wm-c-tab-item-shadow-y-state, 2px)
+              var(--wm-c-tab-item-shadow-blur-state, 3px)
+              var(--wm-c-tab-item-shadow-spread-state, 0px)
+              var(--wm-c-tab-item-shadow-color-state, #00000080);
+
+            .wm-stack-bar-item-icon {
+              filter:
+                brightness(var(--wm-c-tab-icon-filter-brightness-state, 1))
+                contrast(var(--wm-c-tab-icon-filter-contrast-state, 1))
+                grayscale(var(--wm-c-tab-icon-filter-grayscale-state, 0))
+                hue-rotate(var(--wm-c-tab-icon-filter-hue-rotate-state, 0deg))
+                invert(var(--wm-c-tab-icon-filter-invert-state, 0))
+                opacity(var(--wm-c-tab-icon-filter-opacity-state, 1))
+                saturate(var(--wm-c-tab-icon-filter-saturate-state, 1))
+                sepia(var(--wm-c-tab-icon-filter-sepia-state, 0));
+            }
+
+            .wm-stack-bar-item-title {
+              color: var(--wm-c-tab-title-color-state, #ffffff);
+              /* --- */
+              font-weight: var(--wm-c-tab-title-font-weight-state, 600);
+              text-transform: var(--wm-c-tab-title-case-state, none);
+              font-style: var(--wm-c-tab-title-style-state, normal);
+              /* --- */
+              text-shadow:
+                var(--wm-c-tab-title-shadow-x-state, 0px)
+                var(--wm-c-tab-title-shadow-y-state, 0px)
+                var(--wm-c-tab-title-shadow-blur-state, 0px)
+                var(--wm-c-tab-title-shadow-color-state, #00000000);
+            }
+          }
+
+          &.wm-stack-bar-item-active {
+            &::before {
+              opacity: 0;
+            }
+            &::after {
+              opacity: 1;
+              background-position:
+                var(--wm-c-tab-item-image-pos-hori-active, 50%)
+                var(--wm-c-tab-item-image-pos-vert-active, 50%);
+              background-image: var(--wm-c-tab-item-bg-image-active, none);
+              /* --- */
+              filter:
+                brightness(var(--wm-c-tab-item-filter-brightness-active, 1))
+                contrast(var(--wm-c-tab-item-filter-contrast-active, 1))
+                grayscale(var(--wm-c-tab-item-filter-grayscale-active, 0))
+                hue-rotate(var(--wm-c-tab-item-filter-hue-rotate-active, 0deg))
+                invert(var(--wm-c-tab-item-filter-invert-active, 0))
+                opacity(var(--wm-c-tab-item-filter-opacity-active, 1))
+                saturate(var(--wm-c-tab-item-filter-saturate-active, 1))
+                sepia(var(--wm-c-tab-item-filter-sepia-active, 0));
+            }
+            /* --- */
+            background-color: var(--wm-c-tab-item-background-color-active, #0091f8);
+            /* --- */
+            border-style:
+              var(--wm-c-tab-item-top-border-style-active, solid)
+              var(--wm-c-tab-item-right-border-style-active, solid)
+              var(--wm-c-tab-item-bottom-border-style-active, solid)
+              var(--wm-c-tab-item-left-border-style-active, solid);
+            border-color:
+              var(--wm-c-tab-item-top-border-color-active, #00b4ff)
+              var(--wm-c-tab-item-right-border-color-active, #00b4ff)
+              var(--wm-c-tab-item-bottom-border-color-active, #00b4ff)
+              var(--wm-c-tab-item-left-border-color-active, #00b4ff);
+            border-radius:
+              var(--wm-c-tab-item-top-left-border-radius-active, 6px)
+              var(--wm-c-tab-item-top-right-border-radius-active, 6px)
+              var(--wm-c-tab-item-bottom-right-border-radius-active, 6px)
+              var(--wm-c-tab-item-bottom-left-border-radius-active, 6px);
+            /* --- */
+            box-shadow:
+              var(--wm-c-tab-item-shadow-x-active, 0px)
+              var(--wm-c-tab-item-shadow-y-active, 2px)
+              var(--wm-c-tab-item-shadow-blur-active, 3px)
+              var(--wm-c-tab-item-shadow-spread-active, 0px)
+              var(--wm-c-tab-item-shadow-color-active, #00000080);
+
+            .wm-stack-bar-item-icon {
+              filter:
+                brightness(var(--wm-c-tab-icon-filter-brightness-active, 1))
+                contrast(var(--wm-c-tab-icon-filter-contrast-active, 1))
+                grayscale(var(--wm-c-tab-icon-filter-grayscale-active, 0))
+                hue-rotate(var(--wm-c-tab-icon-filter-hue-rotate-active, 0deg))
+                invert(var(--wm-c-tab-icon-filter-invert-active, 0))
+                opacity(var(--wm-c-tab-icon-filter-opacity-active, 1))
+                saturate(var(--wm-c-tab-icon-filter-saturate-active, 1))
+                sepia(var(--wm-c-tab-icon-filter-sepia-active, 0));
+            }
+
+            .wm-stack-bar-item-title {
+              color: var(--wm-c-tab-title-color-active, #ffffff);
+              /* --- */
+              font-weight: var(--wm-c-tab-title-font-weight-active, 600);
+              text-transform: var(--wm-c-tab-title-case-active, none);
+              font-style: var(--wm-c-tab-title-style-active, normal);
+              /* --- */
+              text-shadow:
+                var(--wm-c-tab-title-shadow-x-active, 0px)
+                var(--wm-c-tab-title-shadow-y-active, 2px)
+                var(--wm-c-tab-title-shadow-blur-active, 3px)
+                var(--wm-c-tab-title-shadow-color-active, #00000080);
+            }
+          }
+        }
+      }
+    }
+sharedStyles: ''

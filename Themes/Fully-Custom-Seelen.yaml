@@ -1,0 +1,44 @@
+# Now Here's The Place Where The Theme is Updated No One Is Allowed To Change Anything In This File Except Me (Xiaolingisdabest) And The Theme Creator (Seelen) If You Change Anything In This File You Will Be Banned From The Theme.
+
+# Now The Theme Won't Be Updated Only After Three Days Of This Theme Being Released. If You Want To Update The Theme You Can Contact Me (Xiaolingisdabest) Or The Theme Creator (Seelen) And We Will Update The Theme For You.
+
+# This will be only a demo of How To Add you configs to the theme. You can add your own configs to the theme by following the instructions below.
+
+
+id: '@xiaolingisdabest/Seelen-Community'
+metadata:
+  displayName:
+    en: Seelen Community Theme
+  description:
+    en: >-
+      A theme Made By Seelen Community. 
+  tags:
+    - toolbar
+  appTargetVersion:
+    - 2
+    - 8
+    - 2
+  path: null
+  filename: null
+  bundled: false
+  downloaded_at: null
+# ignore settings
+settings:
+  group:
+    header: ⁂ Theme Settings ⁂
+    items:
+      - syntax: <string>
+        label: ↣ Theme Selection
+        description: null
+        tip: null
+        name: '--Seelen-theme-selection'
+        initialValue: 'User Theme'
+        options:
+          - User Theme (Xiaolingisdabest)
+          - Add Yours
+# The code responsible for adding Own User's Config if the User wants to add his own config to the theme.
+styles:
+  /*
+  The Css Styles of the Theme Will Be Added Here. You Can Add Your Own Configs To The Theme By Adding Your Own Css Styles Here. You Can Add Your Own Config Name And Your Github User In The Following Format eg., 
+  */
+  /* copy all of the code and then add it to your own config and then add your own config name and your github user in the following format eg., User Theme (Xiaolingisdabest) */

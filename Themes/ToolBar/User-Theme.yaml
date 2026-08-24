@@ -1,0 +1,3060 @@
+id: '@xiaolingisdabest/Seelen-Community'
+metadata:
+  displayName:
+    en: Seelen Community Theme
+  description:
+    en: >-
+      A theme Made By Seelen Community. 
+  tags:
+    - toolbar
+  appTargetVersion:
+    - 2
+    - 8
+    - 2
+  path: null
+  filename: null
+  bundled: false
+  downloaded_at: null
+
+settings:
+  - group:
+      header: >-
+        ★ v1.26 ─ Provide feedback & report issues on GitHub or in the
+        #resources post in the Seelen Discord.
+      items:
+        - syntax: <string>
+          label: '● Get Presets (Light & Dark Variants):'
+          description: >-
+            I will add additional presets over time. Either by me or those
+            shared by others (everyone is welcome to share to me via discord or
+            github).
+          tip: null
+          name: '--terv-som-okrask-neam'
+          initialValue: >-
+            https://github.com/K-Ivy/Seelen-UI-Resources/wiki/%22Fully-Cusomizable-Toolbar%22-Theme
+          options: null
+        - syntax: <string>
+          label: >-
+            ∷ Get 'Fully Customizable Toolbar Menus' to customize the module,
+            tooltip, and context menus:
+          description: If not found, it is not out yet or is recieving an update.
+          tip: null
+          name: '--se-otjsar-thing'
+          initialValue: https://seelen.io/resources/k-ivy/full-custom-ftbr-menus
+          options: null
+  - group:
+      header: ✦ Toolbar Font
+      items:
+        - group:
+            header: ╰ All fonts installed on your system are useable.
+            items:
+              - syntax: <string>
+                label: >-
+                  Go to your font list > choose a font > Use the full name in
+                  the below field (Ex: Comic Sans MS) :
+                description: null
+                tip: null
+                name: '--teol-sonm-torkam-perka'
+                initialValue: >-
+                  https://support.microsoft.com/en-us/windows/manage-fonts-in-windows-f12d0657-2fc8-7613-c76f-88d043b334b8
+                options: null
+              - syntax: <string>
+                label: ● Name
+                description: null
+                tip: null
+                name: '--ftbr-toolbar-font'
+                initialValue: inherit
+                options: null
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--ftbr-module-font-color'
+                initialValue: '#b2b7bc'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--ftbr-module-font-color-hover'
+                initialValue: '#c7ced1'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Focus
+                description: null
+                tip: null
+                name: '--ftbr-module-font-color-focused'
+                initialValue: '#c7ced1'
+                options: null
+              - syntax: <length>
+                label: ● Size
+                description: null
+                tip: null
+                name: '--ftbr-module-font-size'
+                initialValue: 14
+                initialValueUnit: px
+              - syntax: <number>
+                label: ╰─ Line Thickness
+                description: null
+                tip: 'Range: 100-900'
+                name: '--ftbr-module-font-weight'
+                initialValue: 600
+                options:
+                  - 100
+                  - 200
+                  - 300
+                  - 400
+                  - 500
+                  - 600
+                  - 700
+                  - 800
+                  - 900
+        - group:
+            header: ' ➔ Transitions :'
+            items:
+              - syntax: <string>
+                label: ● Color
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--module-font-color-transition'
+                initialValue: 0.4s ease
+                options: null
+  - group:
+      header: ✦ Toolbar Sizing
+      items:
+        - syntax: <string>
+          label: ● Width
+          description: null
+          tip: null
+          name: '--ftbr-toolbar-base-width-str'
+          initialValue: 99.4%
+          options: null
+        - syntax: <length>
+          label: ● Height
+          description: null
+          tip: null
+          name: '--ftbr-toolbar-base-height-str'
+          initialValue: 36
+          initialValueUnit: px
+  - group:
+      header: ✦ Top Toolbar Positioning
+      items:
+        - group:
+            header: ╰ When the toolbar is set to the top.
+            items:
+              - syntax: <length>
+                label: ● Distance from the Top
+                description: null
+                tip: null
+                name: '--ftbr-distance-top'
+                initialValue: 5
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰─ Hidden State Offset
+                description: >-
+                  If the toolbar ends up overhanging, part of it still visible
+                  when hidden because of it's size, this allows you to manually
+                  adjust how far it goes up.
+                tip: null
+                name: '--ftbr-hidden-offset-top'
+                initialValue: 41
+                initialValueUnit: px
+  - group:
+      header: ✦ Bottom Toolbar Positioning
+      items:
+        - group:
+            header: ╰ When the toolbar is set to the bottom.
+            items:
+              - syntax: <length>
+                label: ● Distance from the Bottom
+                description: null
+                tip: null
+                name: '--ftbr-distance-bottom'
+                initialValue: 5
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰─ Hidden State Offset
+                description: >-
+                  If the toolbar ends up overhanging, part of it still visible
+                  when hidden because of it's size, this allows you to manually
+                  adjust how far it goes down.
+                tip: null
+                name: '--ftbr-hidden-offset-bottom'
+                initialValue: 41
+                initialValueUnit: px
+  - group:
+      header: ✦ Base Layer of the Toolbar
+      items:
+        - group:
+            header: >-
+              ╰ This is the layer that spans the entire space, holding all the
+              groups.
+            items:
+              - group:
+                  header:  Background
+                  items:
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--ftbr-background-color'
+                      initialValue: '#222222CC'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--ftbr-background-color-hover'
+                      initialValue: '#222222CC'
+                      options: null
+                    - syntax: <string>
+                      label: ● Graphic
+                      description: >-
+                        Set a image or gradiant as a background layer. Make sure
+                        to adjust the transparency of the above color to be able
+                        to see it.
+                      tip: >-
+                        ● Image: url('https://example.png')   ● Gradients:
+                        Linear, Radial, Conic >    ❖ Quick Overview - Refer to
+                        CSS Doc: ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ •
+                        linear-gradient(direction, color, color, ...)
+                                                    ❯ direction = 'to top', 'to
+                        right',       'to bottom', 'to left'              •
+                        radial-gradient(shape at pos, color, color, ...)
+                                                    ❯ shape: circle, ellipse
+                                      ❯ pos: 'center', 'top', 'bottom', 'left',
+                            'right'                          •
+                        conic-gradient(from angle at pos, color)  ➔  angle:
+                        '0deg', '45deg', etc
+                      name: '--ftbr-basel-bg-image'
+                      initialValue: none
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Graphic on Hover
+                      description: null
+                      tip: null
+                      name: '--ftbr-basel-bg-image-hover'
+                      initialValue: none
+                      options: null
+                    - syntax: <string>
+                      label: ╰─ Image Position
+                      description: null
+                      tip: The area of the image that is shown
+                      name: '--ftbr-basel-image-pos'
+                      initialValue: 50%
+                      options:
+                        - 0%
+                        - 10%
+                        - 20%
+                        - 30%
+                        - 40%
+                        - 50%
+                        - 60%
+                        - 70%
+                        - 80%
+                        - 90%
+                        - 100%
+                    - group:
+                        header: ' ❯ Filters for the Graphic :'
+                        items:
+                          - syntax: <number>
+                            label: ● Grayscale
+                            description: null
+                            tip: 0 = none, 1 = grayscale
+                            name: '--ftbr-main-filter-grayscale'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Grayscale on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-grayscale-hover'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ● Brightness
+                            description: null
+                            tip: 0 = dim, 2 = bright
+                            name: '--ftbr-main-filter-brightness'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ╰・Brightness on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-brightness-hover'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ● Contrast
+                            description: null
+                            tip: 0 = none, 2 = high contrast
+                            name: '--ftbr-main-filter-contrast'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ╰・Contrast on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-contrast-hover'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <string>
+                            label: ● Color Hue
+                            description: null
+                            tip: Rotate from 0 to 360 degrees
+                            name: '--ftbr-main-filter-hue-rotate'
+                            initialValue: 0deg
+                            options: null
+                          - syntax: <string>
+                            label: ╰・Hue on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-hue-rotate-hover'
+                            initialValue: 0deg
+                            options: null
+                          - syntax: <number>
+                            label: ● Color Invert
+                            description: null
+                            tip: 0 = none, 1 = inverted
+                            name: '--ftbr-main-filter-invert'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Invert on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-invert-hover'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ● Saturation
+                            description: null
+                            tip: 0 = desaturated, 2 = saturated
+                            name: '--ftbr-main-filter-saturate'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ╰・Saturation on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-saturate-hover'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                              - 1.1
+                              - 1.2
+                              - 1.3
+                              - 1.4
+                              - 1.5
+                              - 1.6
+                              - 1.7
+                              - 1.8
+                              - 1.9
+                              - 2
+                          - syntax: <number>
+                            label: ● Sepia
+                            description: null
+                            tip: 0 = none, 1 = full sepia
+                            name: '--ftbr-main-filter-sepia'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Sepia on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-sepia-hover'
+                            initialValue: 0
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ● Opacity
+                            description: null
+                            tip: 0 = transparent, 1 = opaque
+                            name: '--ftbr-main-filter-opacity'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+                          - syntax: <number>
+                            label: ╰・Opacity on Hover
+                            description: null
+                            tip: null
+                            name: '--ftbr-main-filter-opacity-hover'
+                            initialValue: 1
+                            options:
+                              - 0
+                              - 0.1
+                              - 0.2
+                              - 0.3
+                              - 0.4
+                              - 0.5
+                              - 0.6
+                              - 0.7
+                              - 0.8
+                              - 0.9
+                              - 1
+              - group:
+                  header:  Border
+                  items:
+                    - syntax: <length>
+                      label: ● Thickness
+                      description: null
+                      tip: null
+                      name: '--ftbr-border-thickness'
+                      initialValue: 2
+                      initialValueUnit: px
+                    - syntax: <color>
+                      label: ● Top Color
+                      description: null
+                      tip: null
+                      name: '--ftbr-top-border-color'
+                      initialValue: '#29292933'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-hovered-top-border-color'
+                      initialValue: '#31323366'
+                      options: null
+                    - syntax: <string>
+                      label: ╰─ Style
+                      description: null
+                      tip: null
+                      name: '--ftbr-topborder-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label:   ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-basel-topborder-style-hovered'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <color>
+                      label: ● Bottom Color
+                      description: null
+                      tip: null
+                      name: '--ftbr-bottom-border-color'
+                      initialValue: '#29292933'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-hovered-bottom-border-color'
+                      initialValue: '#31323366'
+                      options: null
+                    - syntax: <string>
+                      label: ╰─ Style
+                      description: null
+                      tip: null
+                      name: '--ftbr-bottomborder-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label:   ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-basel-bottomborder-style-hovered'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <color>
+                      label: ● Right Color
+                      description: null
+                      tip: null
+                      name: '--ftbr-right-border-color'
+                      initialValue: '#29292933'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-hovered-right-border-color'
+                      initialValue: '#31323366'
+                      options: null
+                    - syntax: <string>
+                      label: ╰─ Style
+                      description: null
+                      tip: null
+                      name: '--ftbr-rightborder-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label:   ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-basel-rightborder-style-hovered'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <color>
+                      label: ● Left Color
+                      description: null
+                      tip: null
+                      name: '--ftbr-left-border-color'
+                      initialValue: '#29292933'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-hovered-left-border-color'
+                      initialValue: '#31323366'
+                      options: null
+                    - syntax: <string>
+                      label: ╰─ Style
+                      description: null
+                      tip: null
+                      name: '--ftbr-leftborder-style'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+                    - syntax: <string>
+                      label:   ╰・Style on Hover
+                      description: null
+                      tip: null
+                      name: '--toolbar-basel-leftborder-style-hovered'
+                      initialValue: solid
+                      options:
+                        - solid
+                        - dashed
+                        - dotted
+                        - groove
+                        - ridge
+              - group:
+                  header:  Corner Rounding
+                  items:
+                    - syntax: <length>
+                      label: ● Top Left
+                      description: null
+                      tip: null
+                      name: '--ftbr-top-left-border-radius'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--ftbr-top-left-border-radius-hovered'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Top Right
+                      description: null
+                      tip: null
+                      name: '--ftbr-top-right-border-radius'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--ftbr-top-right-border-radius-hovered'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Left
+                      description: null
+                      tip: null
+                      name: '--ftbr-bottom-left-border-radius'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--ftbr-bottom-left-border-radius-hovered'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Right
+                      description: null
+                      tip: null
+                      name: '--ftbr-bottom-right-border-radius'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ╰・Rounding on Hover
+                      description: null
+                      tip: null
+                      name: '--ftbr-bottom-right-border-radius-hovered'
+                      initialValue: 13
+                      initialValueUnit: px
+              - group:
+                  header:  Drop Shadow
+                  items:
+                    - syntax: <string>
+                      label: ● Control
+                      description: null
+                      tip: X-pos, Y-Pos, Blur, Spread Radius
+                      name: '--toolbar-basel-bshadow'
+                      initialValue: 0px 0px 0px 0px
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Control on Hover
+                      description: null
+                      tip: 'v1.0 Default: 0px 0px 6px 3px'
+                      name: '--toolbar-basel-bshadow-hovered'
+                      initialValue: 0px 0px 0px 0px
+                      options: null
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: 'v1.0 Default: #2f3a5977'
+                      name: '--toolbar-basel-bshadow-color'
+                      initialValue: '#00000000'
+                      options: null
+                    - syntax: <color>
+                      label: ╰・Color on Hover
+                      description: null
+                      tip: 'v1.0 Default: #2f3a598c'
+                      name: '--toolbar-basel-bshadow-color-hovered'
+                      initialValue: '#00000000'
+                      options: null
+              - group:
+                  header: ' ➔ Transitions :'
+                  items:
+                    - syntax: <string>
+                      label: ● Background Color
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--toolbar-basel-background-color-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Background Graphic
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--toolbar-basel-background-image-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Graphic Filters
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--toolbar-basel-filter-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Border Color
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--toolbar-basel-border-color-transition'
+                      initialValue: 0.4s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Corner Rounding
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--toolbar-basel-border-radius-transition'
+                      initialValue: 1.0s ease
+                      options: null
+                    - syntax: <string>
+                      label: ● Drop Shadow
+                      description: null
+                      tip: >-
+                        ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                        cubic-bezier(x1,y1,x2,y2)
+                      name: '--toolbar-basel-drop-shadow-transition'
+                      initialValue: 0.4s ease
+                      options: null
+  - group:
+      header: ✦ Left Group of the Toolbar
+      items:
+        - syntax: <length>
+          label: ╰ Side Extension
+          description: null
+          tip: >-
+            The default value extends the group’s left side to align with the
+            base layer.
+          name: '--leftg-horizontal-pos'
+          initialValue: -14
+          initialValueUnit: px
+        - group:
+            header:  Position
+            items:
+              - syntax: <length>
+                label: ● Vertical
+                description: null
+                tip: null
+                name: '--leftg-vertical-pos'
+                initialValue: 0
+                initialValueUnit: px
+        - group:
+            header:  Padding
+            items:
+              - syntax: <length>
+                label: ● Top
+                description: null
+                tip: null
+                name: '--leftg-top-padding'
+                initialValue: 3
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom
+                description: null
+                tip: null
+                name: '--leftg-bottom-padding'
+                initialValue: 3
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Left
+                description: null
+                tip: null
+                name: '--leftg-left-padding'
+                initialValue: 3
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Right
+                description: null
+                tip: null
+                name: '--leftg-right-padding'
+                initialValue: 3
+                initialValueUnit: px
+        - group:
+            header:  Background
+            items:
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--leftg-background-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--leftg-background-color-hover'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <string>
+                label: ● Graphic
+                description: Set a image or gradiant as the background.
+                tip: >-
+                  ● Image: url('https://example.png')   ● Gradients: Linear,
+                  Radial, Conic >    ❖ Quick Overview - Refer to CSS Doc:
+                  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ • linear-gradient(direction,
+                  color, color, ...)                             ❯ direction =
+                  'to top', 'to right',       'to bottom', 'to left'
+                               • radial-gradient(shape at pos, color, color,
+                  ...)                             ❯ shape: circle, ellipse
+                                ❯ pos: 'center', 'top', 'bottom', 'left',    
+                  'right'                          • conic-gradient(from angle
+                  at pos, color)  ➔  angle: '0deg', '45deg', etc
+                name: '--leftg-bg-image'
+                initialValue: none
+                options: null
+              - syntax: <string>
+                label: ╰・Graphic on Hover
+                description: null
+                tip: null
+                name: '--leftg-bg-image-hover'
+                initialValue: none
+                options: null
+              - syntax: <string>
+                label: ╰─ Image Position
+                description: null
+                tip: The area of the image that is shown
+                name: '--leftg-image-pos'
+                initialValue: 50%
+                options:
+                  - 0%
+                  - 10%
+                  - 20%
+                  - 30%
+                  - 40%
+                  - 50%
+                  - 60%
+                  - 70%
+                  - 80%
+                  - 90%
+                  - 100%
+              - group:
+                  header: ' ❯ Filters for the Graphic :'
+                  items:
+                    - syntax: <number>
+                      label: ● Grayscale
+                      description: null
+                      tip: 0 = none, 1 = grayscale
+                      name: '--leftg-filter-grayscale'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Grayscale on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-grayscale-hover'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Brightness
+                      description: null
+                      tip: 0 = dim, 2 = bright
+                      name: '--leftg-filter-brightness'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Brightness on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-brightness-hover'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Contrast
+                      description: null
+                      tip: 0 = none, 2 = high contrast
+                      name: '--leftg-filter-contrast'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Contrast on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-contrast-hover'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <string>
+                      label: ● Color Hue
+                      description: null
+                      tip: Rotate from 0 to 360 degrees
+                      name: '--leftg-filter-hue-rotate'
+                      initialValue: 0deg
+                      options: null
+                    - syntax: <string>
+                      label: ╰・Hue on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-hue-rotate-hover'
+                      initialValue: 0deg
+                      options: null
+                    - syntax: <number>
+                      label: ● Color Invert
+                      description: null
+                      tip: 0 = none, 1 = inverted
+                      name: '--leftg-filter-invert'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Invert on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-invert-hover'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Saturation
+                      description: null
+                      tip: 0 = desaturated, 2 = saturated
+                      name: '--leftg-filter-saturate'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ╰・Saturation on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-saturate-hover'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                        - 1.1
+                        - 1.2
+                        - 1.3
+                        - 1.4
+                        - 1.5
+                        - 1.6
+                        - 1.7
+                        - 1.8
+                        - 1.9
+                        - 2
+                    - syntax: <number>
+                      label: ● Sepia
+                      description: null
+                      tip: 0 = none, 1 = full sepia
+                      name: '--leftg-filter-sepia'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Sepia on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-sepia-hover'
+                      initialValue: 0
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ● Opacity
+                      description: null
+                      tip: 0 = transparent, 1 = opaque
+                      name: '--leftg-filter-opacity'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+                    - syntax: <number>
+                      label: ╰・Opacity on Hover
+                      description: null
+                      tip: null
+                      name: '--leftg-filter-opacity-hover'
+                      initialValue: 1
+                      options:
+                        - 0
+                        - 0.1
+                        - 0.2
+                        - 0.3
+                        - 0.4
+                        - 0.5
+                        - 0.6
+                        - 0.7
+                        - 0.8
+                        - 0.9
+                        - 1
+        - group:
+            header:  Border
+            items:
+              - syntax: <length>
+                label: ● Thickness
+                description: null
+                tip: null
+                name: '--leftg-border-thickness'
+                initialValue: 2
+                initialValueUnit: px
+              - syntax: <color>
+                label: ● Top Color
+                description: null
+                tip: null
+                name: '--leftg-top-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--leftg-hovered-top-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <string>
+                label: ╰─ Style
+                description: null
+                tip: null
+                name: '--leftg-topborder-style'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+              - syntax: <string>
+                label:   ╰・Style on Hover
+                description: null
+                tip: null
+                name: '--leftg-topborder-style-hovered'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+              - syntax: <color>
+                label: ● Bottom Color
+                description: null
+                tip: null
+                name: '--leftg-bottom-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--leftg-hovered-bottom-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <string>
+                label: ╰─ Style
+                description: null
+                tip: null
+                name: '--leftg-bottomborder-style'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+              - syntax: <string>
+                label:   ╰・Style on Hover
+                description: null
+                tip: null
+                name: '--leftg-bottomborder-style-hovered'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+              - syntax: <color>
+                label: ● Right Color
+                description: null
+                tip: null
+                name: '--leftg-right-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--leftg-hovered-right-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <string>
+                label: ╰─ Style
+                description: null
+                tip: null
+                name: '--leftg-rightborder-style'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+              - syntax: <string>
+                label:   ╰・Style on Hover
+                description: null
+                tip: null
+                name: '--leftg-rightborder-style-hovered'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+              - syntax: <color>
+                label: ● Left Color
+                description: null
+                tip: null
+                name: '--leftg-left-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--leftg-hovered-left-border-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <string>
+                label: ╰─ Style
+                description: null
+                tip: null
+                name: '--leftg-leftborder-style'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+              - syntax: <string>
+                label:   ╰・Style on Hover
+                description: null
+                tip: null
+                name: '--leftg-leftborder-style-hovered'
+                initialValue: solid
+                options:
+                  - solid
+                  - dashed
+                  - dotted
+                  - groove
+                  - ridge
+        - group:
+            header:  Corner Rounding
+            items:
+              - syntax: <length>
+                label: ● Top Left
+                description: null
+                tip: null
+                name: '--leftg-top-left-border-radius'
+                initialValue: 13
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--leftg-top-left-border-radius-hovered'
+                initialValue: 13
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Top Right
+                description: null
+                tip: null
+                name: '--leftg-top-right-border-radius'
+                initialValue: 13
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--leftg-top-right-border-radius-hovered'
+                initialValue: 13
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Left
+                description: null
+                tip: null
+                name: '--leftg-bottom-left-border-radius'
+                initialValue: 13
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--leftg-bottom-left-border-radius-hovered'
+                initialValue: 13
+                initialValueUnit: px
+              - syntax: <length>
+                label: ● Bottom Right
+                description: null
+                tip: null
+                name: '--leftg-bottom-right-border-radius'
+                initialValue: 13
+                initialValueUnit: px
+              - syntax: <length>
+                label: ╰・Rounding on Hover
+                description: null
+                tip: null
+                name: '--leftg-bottom-right-border-radius-hovered'
+                initialValue: 13
+                initialValueUnit: px
+        - group:
+            header:  Drop Shadow
+            items:
+              - syntax: <string>
+                label: ● Control
+                description: null
+                tip: X-pos, Y-Pos, Blur, Spread Radius
+                name: '--leftg-outer-box-shadow'
+                initialValue: 0px 0px 0px 0px
+                options: null
+              - syntax: <string>
+                label: ╰・Control on Hover
+                description: null
+                tip: null
+                name: '--leftg-hovered-box-shadow'
+                initialValue: 0px 0px 0px 0px
+                options: null
+              - syntax: <color>
+                label: ● Color
+                description: null
+                tip: null
+                name: '--leftg-box-shadow-color'
+                initialValue: '#00000000'
+                options: null
+              - syntax: <color>
+                label: ╰・Color on Hover
+                description: null
+                tip: null
+                name: '--leftg-hovered-bshadow-color'
+                initialValue: '#00000000'
+                options: null
+        - group:
+            header: ' ➔ Transitions :'
+            items:
+              - syntax: <string>
+                label: ● Background Color
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--leftg-transition-bg-color'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Background Graphic
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--leftg-transition-bg-image'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Graphic Filters
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--leftg-transition-filter'
+                initialValue: 0.4s ease
+                options: null
+              - syntax: <string>
+                label: ● Border Color
+                description: null
+                tip: >-
+                  ~~ ms/s ease, ease-in, ease-out, ease-in-out, linear,
+                  cubic-bezier(x1,y1,x2,y2)
+                name: '--leftg-transition-border-color'
+                  name: '--ftbr-force-mtbr-bdr-left-bra'
+                      initialValue: 13
+                      initialValueUnit: px
+              - group:
+                  header:  ❯ Center Group
+                  items:
+                    - syntax: <length>
+                      label: ● Top Left
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-center-tla'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Top Right
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-center-tra'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Left
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-center-bla'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Right
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-center-bra'
+                      initialValue: 13
+                      initialValueUnit: px
+              - group:
+                  header:  ❯ Right Group
+                  items:
+                    - syntax: <length>
+                      label: ● Top Left
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-right-tla'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Top Right
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-right-tra'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Left
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-right-bla'
+                      initialValue: 13
+                      initialValueUnit: px
+                    - syntax: <length>
+                      label: ● Bottom Right
+                      description: null
+                      tip: 'Suggestion: 0px'
+                      name: '--ftbr-force-mtbr-bdr-right-bra'
+                      initialValue: 13
+                      initialValueUnit: px
+        - group:
+            header:  Drop Shadows
+            items:
+              - group:
+                  header:  ❯ Base Layer
+                  items:
+                    - syntax: <string>
+                      label: ● Control
+                      description: null
+                      tip: X-pos, Y-Pos, Blur, Spread Radius
+                      name: '--toolbar-onmax-base-drop-shadow-control'
+                      initialValue: 0px 0px 0px 0px
+                      options: null
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--toolbar-onmax-base-drop-shadow-color'
+                      initialValue: '#00000000'
+                      options: null
+              - group:
+                  header:  ❯ Left Group
+                  items:
+                    - syntax: <string>
+                      label: ● Control
+                      description: null
+                      tip: X-pos, Y-Pos, Blur, Spread Radius
+                      name: '--toolbar-onmax-leftg-drop-shadow-control'
+                      initialValue: 0px 0px 0px 0px
+                      options: null
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--toolbar-onmax-leftg-drop-shadow-color'
+                      initialValue: '#00000000'
+                      options: null
+              - group:
+                  header:  ❯ Center Group
+                  items:
+                    - syntax: <string>
+                      label: ● Control
+                      description: null
+                      tip: X-pos, Y-Pos, Blur, Spread Radius
+                      name: '--toolbar-onmax-centerg-drop-shadow-control'
+                      initialValue: 0px 0px 0px 0px
+                      options: null
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--toolbar-onmax-centerg-drop-shadow-color'
+                      initialValue: '#00000000'
+                      options: null
+              - group:
+                  header:  ❯ Right Group
+                  items:
+                    - syntax: <string>
+                      label: ● Control
+                      description: null
+                      tip: X-pos, Y-Pos, Blur, Spread Radius
+                      name: '--toolbar-onmax-rightg-drop-shadow-control'
+                      initialValue: 0px 0px 0px 0px
+                      options: null
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--toolbar-onmax-rightg-drop-shadow-color'
+                      initialValue: '#00000000'
+                      options: null
+              - group:
+                  header:  ❯ Modules
+                  items:
+                    - syntax: <string>
+                      label: ● Control
+                      description: null
+                      tip: X-pos, Y-Pos, Blur, Spread Radius
+                      name: '--toolbar-onmax-modules-drop-shadow-control'
+                      initialValue: 0px 2px 3px 0px
+                      options: null
+                    - syntax: <color>
+                      label: ● Color
+                      description: null
+                      tip: null
+                      name: '--toolbar-onmax-modules-drop-shadow-color'
+                      initialValue: '#00000080'
+                      options: null
+styles:
+  '@seelen/fancy-toolbar': |
+    /* Font */
+    .ft-bar-item {
+      font-family: var(--ftbr-toolbar-font, inherit);
+    }
+    /* -----------------------------------------
+    ! Main Controls
+    ----------------------------------------- */
+    #root {
+      --ftbr-base-width-s: var(--ftbr-toolbar-base-width-str, 99.4%);
+      --ftbr-state-width-s: var(--ftbr-toolbar-state-width-stra, 99.4%);
+      /* * Keep toolbar centered */
+      left: 50%;
+      transform: translateX(-50%);
+      /* -- */
+      width: var(--ftbr-base-width-s) !important;
+      transition:
+        transform 0.4s ease,
+        width var(--toolbar-width-on-maximized-transition, 0.8s ease) !important;
+      /* * Toolbar distance from top/bottom */
+      &:has(.ft-bar.top) {
+        top: var(--ftbr-distance-top, 5px) !important;
+      }
+      &:has(.ft-bar.bottom) {
+        bottom: var(--ftbr-distance-bottom, 5px) !important;
+      }
+      /* * Distance from top/bottom when a Window is Maximized */
+      &:has(.ft-bar.top[data-there-is-maximized-on-background="true"]) {
+        top: var(--ftbr-toolbar-distance-maximized-topa, 5px) !important;
+      }
+      &:has(.ft-bar.bottom[data-there-is-maximized-on-background="true"]) {
+        bottom: var(--ftbr-toolbar-distance-maximized-bottoma, 5px) !important;
+      }
+      /* ----------------------------------------------------
+      ! v2.4.3 Issue Fix:
+      ! - The translate(X) wasn't applied to the hidden state.
+      ----------------------------------------------------- */
+      &:has(.ft-bar-hidden.top:not(:hover)) {
+        transform: translateX(-50%) translateY(calc(var(--ftbr-hidden-offset-top, 41px) * -1)) !important;
+      }
+      &:has(.ft-bar-hidden.bottom:not(:hover)) {
+        transform: translateX(-50%) translateY(calc(var(--ftbr-hidden-offset-bottom, 41px))) !important;
+      }
+      /* -------------------------------------------
+      ! Changes to happen when a Window is Maximized
+      ------------------------------------------- */
+      &:has(.ft-bar[data-there-is-maximized-on-background="true"]) {
+        /* ? Toolbar width and height */
+        width: var(--ftbr-state-width-s) !important;
+        :is(.ft-bar, .ft-bar-left, .ft-bar-center, .ft-bar-right) {
+          height: var(--ftbr-toolbar-state-height-strs, 36px) !important;
+        }
+        /* ? Module height and padding */
+        .ft-bar-item {
+          height: var(--ftbr-module-state-heighta, 26px) !important;
+          /* -- */
+          padding-left: var(--ftbr-module-leftright-padding-maximizeda, 10px) !important;
+          padding-right: var(--ftbr-module-leftright-padding-maximizeda, 10px) !important;
+          padding-top: var(--ftbr-module-updown-padding-maximized, 0px) !important;
+          padding-bottom: var(--ftbr-module-updown-padding-maximized, 0px) !important;
+        }
+        /* ? Indiviual rounding control */
+        .bg-layers > .bg-layer-1,
+        .bg-layers > .bg-layer-2 {
+          border-top-left-radius: var(--ftbr-force-mtbr-bdr-bg-tla, 13px);
+          border-top-right-radius: var(--ftbr-force-mtbr-bdr-bg-tra, 13px);
+          border-bottom-left-radius: var(--ftbr-force-mtbr-bdr-bg-bla, 13px);
+          border-bottom-right-radius: var(--ftbr-force-mtbr-bdr-bg-bra, 13px);
+        }
+        .ft-bar-left {
+          border-top-left-radius: var(--ftbr-force-mtbr-bdr-left-tla, 13px);
+          border-top-right-radius: var(--ftbr-force-mtbr-bdr-left-tra, 13px);
+          border-bottom-left-radius: var(--ftbr-force-mtbr-bdr-left-bla, 13px);
+          border-bottom-right-radius: var(--ftbr-force-mtbr-bdr-left-bra, 13px);
+        }
+        .ft-bar-center {
+          border-top-left-radius: var(--ftbr-force-mtbr-bdr-center-tla, 13px);
+          border-top-right-radius: var(--ftbr-force-mtbr-bdr-center-tra, 13px);
+          border-bottom-left-radius: var(--ftbr-force-mtbr-bdr-center-bla, 13px);
+          border-bottom-right-radius: var(--ftbr-force-mtbr-bdr-center-bra, 13px);
+        }
+        .ft-bar-right {
+          border-top-left-radius: var(--ftbr-force-mtbr-bdr-right-tla, 13px);
+          border-top-right-radius: var(--ftbr-force-mtbr-bdr-right-tra, 13px);
+          border-bottom-left-radius: var(--ftbr-force-mtbr-bdr-right-bla, 13px);
+          border-bottom-right-radius: var(--ftbr-force-mtbr-bdr-right-bra, 13px);
+        }
+        /* * Drop-shadow control - Remove all by default */
+        .ft-bar {
+          box-shadow: var(--toolbar-onmax-base-drop-shadow-control, 0px 0px 0px 0px) var(--toolbar-onmax-base-drop-shadow-color, #00000000) !important;
+        }
+        .ft-bar-left {
+          box-shadow: var(--toolbar-onmax-leftg-drop-shadow-control, 0px 0px 0px 0px) var(--toolbar-onmax-leftg-drop-shadow-color, #00000000) !important;
+        }
+        .ft-bar-center {
+          box-shadow: var(--toolbar-onmax-centerg-drop-shadow-control, 0px 0px 0px 0px) var(--toolbar-onmax-centerg-drop-shadow-color, #00000000) !important;
+        }
+        .ft-bar-right {
+          box-shadow: var(--toolbar-onmax-rightg-drop-shadow-control, 0px 0px 0px 0px) var(--toolbar-onmax-rightg-drop-shadow-color, #00000000) !important;
+        }
+        .ft-bar-item {
+          box-shadow: var(--toolbar-onmax-modules-drop-shadow-control, 0px 2px 3px 0px) var(--toolbar-onmax-modules-drop-shadow-color, #00000080) !important;
+        }
+        /* * Group seperation */
+        .ft-bar {
+          gap: var(--ftbr-max-state-group-seperation, 6px) !important;
+        }
+      }
+      /* -------------------------------------------
+      ! Changes to happen when a Window is Maximized
+      ! AND Dynamic Color is enabled
+      ! Dynamic color has been removed as of latest.
+      ------------------------------------------- */
+      /* &:has(.ft-bar[data-dynamic-color="true"][data-there-is-maximized-on-background="true"]) {
+        :is(.ft-bar .bg-layer-2, .ft-bar-left, .ft-bar-center, .ft-bar-right) {
+          background-color: var(--color-maximized-on-bg-background) !important;
+          border-color: var(--color-maximized-on-bg-background);
+        }
+        .ft-bar {
+          gap: 0px !important;
+        }
+      } */
+    }
+    .ft-bar {
+      height: var(--ftbr-toolbar-base-height-str, 36px) !important;
+    }
+
+    /* -----------------------------------------
+    ! Toolbar Base Layer
+    ----------------------------------------- */
+    .ft-bar {
+      box-shadow: var(--toolbar-basel-bshadow, 0px 0px 0px 0px) var(--toolbar-basel-bshadow-color, #00000000);
+      /* -- */
+      border-top-left-radius: var(--ftbr-top-left-border-radius, 13px);
+      border-bottom-left-radius: var(--ftbr-bottom-left-border-radius, 13px);
+      border-top-right-radius: var(--ftbr-top-right-border-radius, 13px);
+      border-bottom-right-radius: var(--ftbr-bottom-right-border-radius, 13px);
+      /* -- */
+      transition:
+        border-radius var(--toolbar-basel-border-radius-transition, 1.0s ease),
+        box-shadow var(--toolbar-basel-drop-shadow-transition, 0.4s ease);
+      /* -- */
+      .bg-layer-1 {
+        border-top-left-radius: var(--ftbr-top-left-border-radius, 13px);
+        border-bottom-left-radius: var(--ftbr-bottom-left-border-radius, 13px);
+        border-top-right-radius: var(--ftbr-top-right-border-radius, 13px);
+        border-bottom-right-radius: var(--ftbr-bottom-right-border-radius, 13px);
+        /* -- */
+        background-position: 100% var(--ftbr-basel-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--ftbr-basel-bg-image, none);
+        background-repeat: no-repeat;
+        background-color: transparent;
+        /* -- */
+        filter:
+          brightness(var(--ftbr-main-filter-brightness, 1))
+          contrast(var(--ftbr-main-filter-contrast, 1))
+          grayscale(var(--ftbr-main-filter-grayscale, 0))
+          hue-rotate(var(--ftbr-main-filter-hue-rotate, 0deg))
+          invert(var(--ftbr-main-filter-invert, 0))
+          opacity(var(--ftbr-main-filter-opacity, 1))
+          saturate(var(--ftbr-main-filter-saturate, 1))
+          sepia(var(--ftbr-main-filter-sepia, 0));
+        /* -- */
+        transition:
+          border-radius var(--toolbar-basel-border-radius-transition, 1.0s ease),
+          filter var(--toolbar-basel-filter-transition, 0.4s ease);
+        /* -- */
+        &::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          /* -- */
+          border-top-left-radius: var(--ftbr-top-left-border-radius, 13px);
+          border-bottom-left-radius: var(--ftbr-bottom-left-border-radius, 13px);
+          border-top-right-radius: var(--ftbr-top-right-border-radius, 13px);
+          border-bottom-right-radius: var(--ftbr-bottom-right-border-radius, 13px);
+          /* -- */
+          background-repeat: no-repeat;
+          background-position: 100% var(--ftbr-basel-image-pos, 50%);
+          background-size: cover;
+          background-image: var(--ftbr-basel-bg-image-hover, none);
+          opacity: 0;
+          transition:
+            opacity var(--toolbar-basel-background-image-transition, 0.4s ease);
+        }
+      }
+      /* -- */
+      .bg-layer-2 {
+        background-color: var(--ftbr-background-color, #222222CC);
+        /* -- */
+        border-top: var(--ftbr-border-thickness, 2px) var(--ftbr-topborder-style, solid) var(--ftbr-top-border-color, #29292933);
+        border-bottom: var(--ftbr-border-thickness, 2px) var(--ftbr-bottomborder-style, solid) var(--ftbr-bottom-border-color, #29292933);
+        border-right: var(--ftbr-border-thickness, 2px) var(--ftbr-rightborder-style, solid) var(--ftbr-right-border-color, #29292933);
+        border-left: var(--ftbr-border-thickness, 2px) var(--ftbr-leftborder-style, solid) var(--ftbr-left-border-color, #29292933);
+        /* -- */
+        border-top-left-radius: var(--ftbr-top-left-border-radius, 13px);
+        border-bottom-left-radius: var(--ftbr-bottom-left-border-radius, 13px);
+        border-top-right-radius: var(--ftbr-top-right-border-radius, 13px);
+        border-bottom-right-radius: var(--ftbr-bottom-right-border-radius, 13px);
+        /* -- */
+        transition:
+          background-color var(--toolbar-basel-background-color-transition, 0.4s ease),
+          border-color var(--toolbar-basel-border-color-transition, 0.4s ease),
+          border-radius var(--toolbar-basel-border-radius-transition, 1.0s ease);
+      }
+      /* -- */
+      &:hover {
+        box-shadow: var(--toolbar-basel-bshadow-hovered, 0px 0px 0px 0px) var(--toolbar-basel-bshadow-color-hovered, #00000000);
+        /* -- */
+        border-top-left-radius: var(--ftbr-top-left-border-radius-hovered, 13px);
+        border-bottom-left-radius: var(--ftbr-bottom-left-border-radius-hovered, 13px);
+        border-top-right-radius: var(--ftbr-top-right-border-radius-hovered, 13px);
+        border-bottom-right-radius: var(--ftbr-bottom-right-border-radius-hovered, 13px);
+        /* -- */
+        .bg-layer-1 {
+          border-top-left-radius: var(--ftbr-top-left-border-radius-hovered, 13px);
+          border-bottom-left-radius: var(--ftbr-bottom-left-border-radius-hovered, 13px);
+          border-top-right-radius: var(--ftbr-top-right-border-radius-hovered, 13px);
+          border-bottom-right-radius: var(--ftbr-bottom-right-border-radius-hovered, 13px);
+          /* -- */
+          filter:
+            brightness(var(--ftbr-main-filter-brightness-hover, 1))
+            contrast(var(--ftbr-main-filter-contrast-hover, 1))
+            grayscale(var(--ftbr-main-filter-grayscale-hover, 0))
+            hue-rotate(var(--ftbr-main-filter-hue-rotate-hover, 0deg))
+            invert(var(--ftbr-main-filter-invert-hover, 0))
+            opacity(var(--ftbr-main-filter-opacity-hover, 1))
+            saturate(var(--ftbr-main-filter-saturate-hover, 1))
+            sepia(var(--ftbr-main-filter-sepia-hover, 0));
+          /* -- */
+          &::after {
+            opacity: 1;
+          }
+        }
+        /* -- */
+        .bg-layer-2 {
+          background-color: var(--ftbr-background-color-hover, #222222CC);
+          /* -- */
+          border-top-color: var(--toolbar-hovered-top-border-color, #31323366);
+          border-right-color: var(--toolbar-hovered-right-border-color, #31323366);
+          border-bottom-color: var(--toolbar-hovered-bottom-border-color, #31323366);
+          border-left-color: var(--toolbar-hovered-left-border-color, #31323366);
+          /* -- */
+          border-top-left-radius: var(--ftbr-top-left-border-radius-hovered, 13px);
+          border-bottom-left-radius: var(--ftbr-bottom-left-border-radius-hovered, 13px);
+          border-top-right-radius: var(--ftbr-top-right-border-radius-hovered, 13px);
+          border-bottom-right-radius: var(--ftbr-bottom-right-border-radius-hovered, 13px);
+          /* -- */
+          border-top-style: var(--toolbar-basel-topborder-style-hovered, solid);
+          border-right-style: var(--toolbar-basel-rightborder-style-hovered, solid);
+          border-bottom-style: var(--toolbar-basel-bottomborder-style-hovered, solid);
+          border-left-style: var(--toolbar-basel-leftborder-style-hovered, solid);
+        }
+      }
+    }
+
+    /* -----------------------------------------
+    ! All Group Controls
+    ----------------------------------------- */
+    /* ! forgot what issue is caused when value is set to max-content but need
+    to fix it */
+    .ft-bar-left,
+    .ft-bar-center,
+    .ft-bar-right {
+      max-width: var(--ftbr-group-max-content, none) !important;
+    }
+
+    /* -----------------------------------------
+    ! Left Group
+    ----------------------------------------- */
+
+    .ft-bar-left {
+      position: relative;
+      margin-bottom: var(--leftg-vertical-pos, 0px) !important;
+      margin-left: var(--leftg-horizontal-pos, -14px) !important;
+      /* -- */
+      padding-top: var(--leftg-top-padding, 3px) !important;
+      padding-bottom: var(--leftg-bottom-padding, 3px) !important;
+      padding-left: var(--leftg-left-padding, 3px) !important;
+      padding-right: var(--leftg-right-padding, 3px) !important;
+      /* -- */
+      border-top: var(--leftg-border-thickness, 2px) var(--leftg-topborder-style, solid) var(--leftg-top-border-color, #00000000);
+      border-bottom: var(--leftg-border-thickness, 2px) var(--leftg-bottomborder-style, solid) var(--leftg-bottom-border-color, #00000000);
+      border-right: var(--leftg-border-thickness, 2px) var(--leftg-rightborder-style, solid) var(--leftg-right-border-color, #00000000);
+      border-left: var(--leftg-border-thickness, 2px) var(--leftg-leftborder-style, solid) var(--leftg-left-border-color, #00000000);
+      /* -- */
+      border-top-left-radius: var(--leftg-top-left-border-radius, 13px);
+      border-bottom-left-radius: var(--leftg-bottom-left-border-radius, 13px);
+      border-top-right-radius: var(--leftg-top-right-border-radius, 13px);
+      border-bottom-right-radius: var(--leftg-bottom-right-border-radius, 13px);
+      /* -- */
+      box-shadow: var(--leftg-outer-box-shadow, 0px 0px 0px 0px) var(--leftg-box-shadow-color, #00000000);
+      /* -- */
+      background-color: var(--leftg-background-color, #00000000);
+      /* -- */
+      transition:
+        box-shadow var(--leftg-transition-box-shadow, 0.4s ease),
+        border-radius var(--leftg-transition-border-radius, 1.0s ease),
+        border-color var(--leftg-transition-border-color, 0.4s ease),
+        background-color var(--leftg-transition-bg-color, 0.4s ease);
+      /* Background image - Base */
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 1;
+        z-index: 0;
+        pointer-events: none;
+        border-radius: 0px;
+        /* -- */
+        background-position: 100% var(--leftg-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--leftg-bg-image, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--leftg-filter-brightness, 1))
+          contrast(var(--leftg-filter-contrast, 1))
+          grayscale(var(--leftg-filter-grayscale, 0))
+          hue-rotate(var(--leftg-filter-hue-rotate, 0deg))
+          invert(var(--leftg-filter-invert, 0))
+          opacity(var(--leftg-filter-opacity, 1))
+          saturate(var(--leftg-filter-saturate, 1))
+          sepia(var(--leftg-filter-sepia, 0));
+        /* -- */
+        transition:
+          filter var(--leftg-transition-filter, 0.4s ease),
+          opacity var(--leftg-transition-bg-image, 0.4s ease);
+      }
+      /* Background Image - Hover */
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        z-index: 0;
+        pointer-events: none;
+        border-radius: 0px;
+        /* -- */
+        background-position: 100% var(--leftg-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--leftg-bg-image-hover, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--leftg-filter-brightness-hover, 1))
+          contrast(var(--leftg-filter-contrast-hover, 1))
+          grayscale(var(--leftg-filter-grayscale-hover, 0))
+          hue-rotate(var(--leftg-filter-hue-rotate-hover, 0deg))
+          invert(var(--leftg-filter-invert-hover, 0))
+          opacity(var(--leftg-filter-opacity-hover, 1))
+          saturate(var(--leftg-filter-saturate-hover, 1))
+          sepia(var(--leftg-filter-sepia-hover, 0));
+        /* -- */
+        transition:
+          filter var(--leftg-transition-filter, 0.4s ease),
+          opacity var(--leftg-transition-bg-image, 0.4s ease);
+      }
+      /* Ensure modules dont go under */
+      > * {
+        position: relative;
+        z-index: 2;
+      }
+      /* -- */
+      &:hover {
+        border-top-color: var(--leftg-hovered-top-border-color, #00000000);
+        border-right-color: var(--leftg-hovered-right-border-color, #00000000);
+        border-bottom-color: var(--leftg-hovered-bottom-border-color, #00000000);
+        border-left-color: var(--leftg-hovered-left-border-color, #00000000);
+        /* -- */
+        border-top-left-radius: var(--leftg-top-left-border-radius-hovered, 13px);
+        border-bottom-left-radius: var(--leftg-bottom-left-border-radius-hovered, 13px);
+        border-top-right-radius: var(--leftg-top-right-border-radius-hovered, 13px);
+        border-bottom-right-radius: var(--leftg-bottom-right-border-radius-hovered, 13px);
+        /* -- */
+        box-shadow: var(--leftg-hovered-box-shadow, 0px 0px 0px 0px) var(--leftg-hovered-bshadow-color, #00000000);
+        /* -- */
+        background-color: var(--leftg-background-color-hover, #00000000);
+        /* -- */
+        border-top-style: var(--leftg-topborder-style-hovered, solid);
+        border-right-style: var(--leftg-rightborder-style-hovered, solid);
+        border-bottom-style: var(--leftg-bottomborder-style-hovered, solid);
+        border-left-style: var(--leftg-leftborder-style-hovered, solid);
+        &::before {
+          opacity: 0;
+        }
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+
+    /* -----------------------------------------
+    ! Center Group
+    ----------------------------------------- */
+
+    /* ? spacing between left, center, right groups */
+    .ft-bar {
+      gap: var(--centerg-side-gap, 6px) !important;
+    }
+
+    .ft-bar-center {
+      position: relative;
+      margin-bottom: var(--centerg-vertical-pos, 0px) !important;
+      /* -- */
+      padding-top: var(--centerg-top-padding, 3px) !important;
+      padding-bottom: var(--centerg-bottom-padding, 3px) !important;
+      padding-left: var(--centerg-left-padding, 3px) !important;
+      padding-right: var(--centerg-right-padding, 3px) !important;
+      /* -- */
+      border-top: var(--centerg-border-thickness, 2px) var(--centerg-topborder-style, solid) var(--centerg-top-border-color, #00000000);
+      border-bottom: var(--centerg-border-thickness, 2px) var(--centerg-bottomborder-style, solid) var(--centerg-bottom-border-color, #00000000);
+      border-right: var(--centerg-border-thickness, 2px) var(--centerg-rightborder-style, solid) var(--centerg-right-border-color, #00000000);
+      border-left: var(--centerg-border-thickness, 2px) var(--centerg-leftborder-style, solid) var(--centerg-left-border-color, #00000000);
+      /* -- */
+      border-top-left-radius: var(--centerg-top-left-border-radius, 13px);
+      border-bottom-left-radius: var(--centerg-bottom-left-border-radius, 13px);
+      border-top-right-radius: var(--centerg-top-right-border-radius, 13px);
+      border-bottom-right-radius: var(--centerg-bottom-right-border-radius, 13px);
+      /* -- */
+      box-shadow: var(--centerg-outer-box-shadow, 0px 0px 0px 0px) var(--centerg-box-shadow-color, #00000000);
+      /* -- */
+      background-color: var(--centerg-background-color, #00000000);
+      /* -- */
+      transition:
+        box-shadow var(--centerg-hover-transition-box-shadow, 0.4s ease),
+        border-radius var(--centerg-hover-transition-border-radius, 0.4s ease),
+        border-color var(--centerg-hover-transition-border, 0.4s ease),
+        background-color var(--centerg-hover-transition-bg-color, 0.4s ease);
+      /* Background image - Base */
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 1;
+        z-index: 0;
+        pointer-events: none;
+        /* Comprimise as "overflow: hidden" cannot be used here (modules half go into the edges as spacing is gone). Subtract 2px is needed as the image leaves slight empty gaps on the edges with the same value. Max ensures the subtract never go below zero. Properly better way exists. */
+        border-top-left-radius: max(calc(var(--centerg-top-left-border-radius, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        border-top-right-radius: max(calc(var(--centerg-top-right-border-radius, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        border-bottom-right-radius: max(calc(var(--centerg-bottom-right-border-radius, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        border-bottom-left-radius: max(calc(var(--centerg-bottom-left-border-radius, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        /* -- */
+        background-position: 100% var(--centerg-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--centerg-bg-image, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--centerg-filter-brightness, 1))
+          contrast(var(--centerg-filter-contrast, 1))
+          grayscale(var(--centerg-filter-grayscale, 0))
+          hue-rotate(var(--centerg-filter-hue-rotate, 0deg))
+          invert(var(--centerg-filter-invert, 0))
+          opacity(var(--centerg-filter-opacity, 1))
+          saturate(var(--centerg-filter-saturate, 1))
+          sepia(var(--centerg-filter-sepia, 0));
+        /* -- */
+        transition:
+          filter var(--centerg-transition-filter, 0.4s ease),
+          opacity var(--centerg-transition-bg-image, 0.4s ease);
+      }
+      /* Background Image - Hover */
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        border-top-left-radius: max(calc(var(--centerg-top-left-border-radius-hovered, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        border-top-right-radius: max(calc(var(--centerg-top-right-border-radius-hovered, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        border-bottom-right-radius: max(calc(var(--centerg-bottom-right-border-radius-hovered, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        border-bottom-left-radius: max(calc(var(--centerg-bottom-left-border-radius-hovered, 13px) - var(--centerg-graphic-radius-subcorr, 2px)), 0px);
+        /* -- */
+        background-position: 100% var(--centerg-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--centerg-bg-image-hover, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--centerg-filter-brightness-hover, 1))
+          contrast(var(--centerg-filter-contrast-hover, 1))
+          grayscale(var(--centerg-filter-grayscale-hover, 0))
+          hue-rotate(var(--centerg-filter-hue-rotate-hover, 0deg))
+          invert(var(--centerg-filter-invert-hover, 0))
+          opacity(var(--centerg-filter-opacity-hover, 1))
+          saturate(var(--centerg-filter-saturate-hover, 1))
+          sepia(var(--centerg-filter-sepia-hover, 0));
+        /* -- */
+        transition:
+          filter var(--centerg-transition-filter, 0.4s ease),
+          opacity var(--centerg-transition-bg-image, 0.4s ease);
+      }
+      /* Ensure modules dont go under */
+      > * {
+        position: relative;
+        z-index: 2;
+      }
+      /* -- */
+      &:hover {
+        border-top-color: var(--centerg-hovered-top-border-color, #00000000);
+        border-right-color: var(--centerg-hovered-right-border-color, #00000000);
+        border-bottom-color: var(--centerg-hovered-bottom-border-color, #00000000);
+        border-left-color: var(--centerg-hovered-left-border-color, #00000000);
+        /* -- */
+        border-top-left-radius: var(--centerg-top-left-border-radius-hovered, 13px);
+        border-bottom-left-radius: var(--centerg-bottom-left-border-radius-hovered, 13px);
+        border-top-right-radius: var(--centerg-top-right-border-radius-hovered, 13px);
+        border-bottom-right-radius: var(--centerg-bottom-right-border-radius-hovered, 13px);
+        /* -- */
+        box-shadow: var(--centerg-hovered-box-shadow, 0px 0px 0px 0px) var(--centerg-hovered-bshadow-color, #00000000) !important;
+        /* -- */
+        background-color: var(--centerg-background-color-hover, #00000000);
+        /* -- */
+        border-top-style: var(--centerg-topborder-style-hovered, solid);
+        border-right-style: var(--centerg-rightborder-style-hovered, solid);
+        border-bottom-style: var(--centerg-bottomborder-style-hovered, solid);
+        border-left-style: var(--centerg-leftborder-style-hovered, solid);
+        &::before {
+          opacity: 0;
+        }
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+
+    /* -----------------------------------------
+    ! Right Group
+    ----------------------------------------- */
+
+    .ft-bar-right {
+      position: relative;
+      margin-bottom: var(--rightg-vertical-pos, 0px) !important;
+      margin-right: var(--rightg-horizontal-pos, -14px) !important;
+      /* -- */
+      padding-top: var(--rightg-top-padding, 3px) !important;
+      padding-bottom: var(--rightg-bottom-padding, 3px) !important;
+      padding-left: var(--rightg-left-padding, 3px) !important;
+      padding-right: var(--rightg-right-padding, 3px) !important;
+      /* -- */
+      border-top: var(--rightg-border-thickness, 2px) var(--rightg-topborder-style, solid) var(--rightg-top-border-color, #00000000);
+      border-bottom: var(--rightg-border-thickness, 2px) var(--rightg-bottomborder-style, solid) var(--rightg-bottom-border-color, #00000000);
+      border-right: var(--rightg-border-thickness, 2px) var(--rightg-rightborder-style, solid) var(--rightg-right-border-color, #00000000);
+      border-left: var(--rightg-border-thickness, 2px) var(--rightg-leftborder-style, solid) var(--rightg-left-border-color, #00000000);
+      /* -- */
+      border-top-left-radius: var(--rightg-top-left-border-radius, 13px);
+      border-bottom-left-radius: var(--rightg-bottom-left-border-radius, 13px);
+      border-top-right-radius: var(--rightg-top-right-border-radius, 13px);
+      border-bottom-right-radius: var(--rightg-bottom-right-border-radius, 13px);
+      /* -- */
+      box-shadow: var(--rightg-outer-box-shadow, 0px 0px 0px 0px) var(--rightg-box-shadow-color, #00000000);
+      /* -- */
+      background-color: var(--rightg-background-color, #00000000);
+      /* -- */
+      transition:
+        box-shadow var(--rightg-hover-transition-box-shadow, 0.4s ease),
+        border-radius var(--rightg-hover-transition-border-radius, 1.0s ease),
+        border-color var(--rightg-hover-transition-border, 0.4s ease),
+        background-color var(--rightg-bg-c-transition, 0.4s ease);
+      /* Background image */
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 1;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--rightg-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--rightg-bg-image, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--rightg-filter-brightness, 1))
+          contrast(var(--rightg-filter-contrast, 1))
+          grayscale(var(--rightg-filter-grayscale, 0))
+          hue-rotate(var(--rightg-filter-hue-rotate, 0deg))
+          invert(var(--rightg-filter-invert, 0))
+          opacity(var(--rightg-filter-opacity, 1))
+          saturate(var(--rightg-filter-saturate, 1))
+          sepia(var(--rightg-filter-sepia, 0));
+        /* -- */
+        transition:
+          filter var(--rightg-transition-filter, 0.4s ease),
+          opacity var(--rightg-transition-bg-image, 0.4s ease);
+      }
+      /* -- */
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--rightg-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--rightg-bg-image-hover, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--rightg-filter-brightness-hover, 1))
+          contrast(var(--rightg-filter-contrast-hover, 1))
+          grayscale(var(--rightg-filter-grayscale-hover, 0))
+          hue-rotate(var(--rightg-filter-hue-rotate-hover, 0deg))
+          invert(var(--rightg-filter-invert-hover, 0))
+          opacity(var(--rightg-filter-opacity-hover, 1))
+          saturate(var(--rightg-filter-saturate-hover, 1))
+          sepia(var(--rightg-filter-sepia-hover, 0));
+        /* -- */
+        transition:
+          filter var(--rightg-transition-filter, 0.4s ease),
+          opacity var(--rightg-transition-bg-image, 0.4s ease);
+      }
+      /* Ensure modules dont go under */
+      > * {
+        position: relative;
+        z-index: 2;
+      }
+      /* -- */
+      &:hover {
+        border-top-color: var(--rightg-hovered-top-border-color, #00000000);
+        border-right-color: var(--rightg-hovered-right-border-color, #00000000);
+        border-bottom-color: var(--rightg-hovered-bottom-border-color, #00000000);
+        border-left-color: var(--rightg-hovered-left-border-color, #00000000);
+        /* -- */
+        border-top-left-radius: var(--rightg-top-left-border-radius-hovered, 13px);
+        border-bottom-left-radius: var(--rightg-bottom-left-border-radius-hovered, 13px);
+        border-top-right-radius: var(--rightg-top-right-border-radius-hovered, 13px);
+        border-bottom-right-radius: var(--rightg-bottom-right-border-radius-hovered, 13px);
+        /* -- */
+        box-shadow: var(--rightg-hovered-box-shadow, 0px 0px 0px 0px) var(--rightg-hovered-bshadow-color, #00000000) !important;
+        /* -- */
+        background-color: var(--rightg-background-color-hover, #00000000);
+        /* -- */
+        border-top-style: var(--rightg-topborder-style-hovered, solid);
+        border-right-style: var(--rightg-rightborder-style-hovered, solid);
+        border-bottom-style: var(--rightg-bottomborder-style-hovered, solid);
+        border-left-style: var(--rightg-leftborder-style-hovered, solid);
+        &::before {
+          opacity: 0;
+        }
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+
+    /* --------------------------------------------
+    ! Modules Controls
+    /* ----------------------------------------- */
+    .ft-bar {
+      .ft-bar-left, .ft-bar-center, .ft-bar-right {
+        /* ? Gap between modules */
+        gap: var(--ftbr-module-gap-ctrl, 6px) !important;
+      }
+    }
+
+    .ft-bar-item {
+      position: relative;
+      overflow: hidden;
+      /* -- */
+      font-size: var(--ftbr-module-font-size, 14px);
+      font-weight: var(--ftbr-module-font-weight, 600);
+      color: var(--ftbr-module-font-color, #b2b7bc);
+      /* -- */
+      height: var(--ftbr-module-full-height, 26px) !important;
+      /* -- */
+      padding-top: var(--ftbr-module-top-padding, 0px);
+      padding-bottom: var(--ftbr-module-bottom-padding, 0px);
+      padding-left: var(--ftbr-module-left-padding, 10px);
+      padding-right: var(--ftbr-module-right-padding, 10px);
+      /* -- */
+      border-top: var(--ftbr-module-border-thickness, 2px) var(--modules-topborder-style, solid) var(--ftbr-module-top-border-color, #2e2e2e);
+      border-bottom: var(--ftbr-module-border-thickness, 2px) var(--modules-bottomborder-style, solid) var(--ftbr-module-bottom-border-color, #2e2e2e);
+      border-right: var(--ftbr-module-border-thickness, 2px) var(--modules-rightborder-style, solid) var(--ftbr-module-right-border-color, #2e2e2e);
+      border-left: var(--ftbr-module-border-thickness, 2px) var(--modules-leftborder-style, solid) var(--ftbr-module-left-border-color, #2e2e2e);
+      /* -- */
+      border-top-left-radius: var(--module-top-left-border-radius, 13px);
+      border-bottom-left-radius: var(--module-bottom-left-border-radius, 13px);
+      border-top-right-radius: var(--module-top-right-border-radius, 13px);
+      border-bottom-right-radius: var(--module-bottom-right-border-radius, 13px);
+      /* -- */
+      box-shadow: var(--toolbar-modules-outer-box-shadow, 0px 2px 3px 0px) var(--toolbar-modules-box-shadow-color, #00000080);
+      /* -- */
+      transition:
+        padding-left var(--ftbr-module-padding-maximized-transition, 0.4s ease),
+        padding-right var(--ftbr-module-padding-maximized-transition, 0.4s ease),
+        padding-top var(--ftbr-module-padding-maximized-transition, 0.4s ease),
+        padding-bottom var(--ftbr-module-padding-maximized-transition, 0.4s ease),
+        box-shadow var(--modules-hover-transition-box-shadow, 0.4s ease),
+        border-radius var(--module-transition-border-radius, 1.0s ease),
+        border-color var(--module-transition-border-color, 0.4s ease),
+        color var(--module-font-color-transition, 0.4s ease),
+        background-color var(--modules-bg-c-transition, 0.4s ease);
+      /* standard state */
+      &:hover {
+        color: var(--ftbr-module-font-color-hover, #c7ced1);
+        /* -- */
+        border-top-color: var(--toolbar-module-hovered-top-border-color, #363636);
+        border-right-color: var(--toolbar-module-hovered-right-border-color, #363636);
+        border-bottom-color: var(--toolbar-module-hovered-bottom-border-color, #363636);
+        border-left-color: var(--toolbar-module-hovered-left-border-color, #363636);
+        /* -- */
+        border-top-left-radius: var(--module-top-left-border-radius-hovered, 13px);
+        border-bottom-left-radius: var(--module-bottom-left-border-radius-hovered, 13px);
+        border-top-right-radius: var(--module-top-right-border-radius-hovered, 13px);
+        border-bottom-right-radius: var(--module-bottom-right-border-radius-hovered, 13px);
+        /* -- */
+        border-top-style: var(--modules-topborder-style-hovered, solid);
+        border-right-style: var(--modules-rightborder-style-hovered, solid);
+        border-bottom-style: var(--modules-bottomborder-style-hovered, solid);
+        border-left-style: var(--modules-leftborder-style-hovered, solid);
+        /* -- */
+        box-shadow: var(--toolbar-modules-hovered-outer-box-shadow, 0px 2px 3px 0px) var(--toolbar-modules-hovered-box-shadow-color, #00000080) !important;
+      }
+      /* -- */
+      &:focus,
+      &:active {
+        color: var(--ftbr-module-font-color-focused, #c7ced1);
+      }
+      /* --------------------
+      ! Clickable Modules
+      -------------------- */
+      &.ft-bar-item-clickable {
+        background-color: var(--ftbr-module-clickable-bg-color, #3a3a3b);
+        /* Background Image - Base */
+        &::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          opacity: 1;
+          border-radius: 0px;
+          z-index: 0;
+          pointer-events: none;
+          /* -- */
+          background-position: 100% var(--ftbr-module-clickable-image-pos, 50%);
+          background-size: cover;
+          background-image: var(--ftbr-module-clickable-bg-image, none);
+          background-repeat: no-repeat;
+          /* -- */
+          filter:
+            brightness(var(--module-clickable-filter-brightness, 1))
+            contrast(var(--module-clickable-filter-contrast, 1))
+            grayscale(var(--module-clickable-filter-grayscale, 0))
+            hue-rotate(var(--module-clickable-filter-hue-rotate, 0deg))
+            invert(var(--module-clickable-filter-invert, 0))
+            opacity(var(--module-clickable-filter-opacity, 1))
+            saturate(var(--module-clickable-filter-saturate, 1))
+            sepia(var(--module-clickable-filter-sepia, 0));
+          /* -- */
+          transition:
+            filter var(--modules-transition-filter, 0.4s ease),
+            opacity var(--modules-transition-bg-image, 0.4s ease);
+        }
+        /* Background Image - Hover */
+        &::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          opacity: 0;
+          border-radius: 0px;
+          z-index: 0;
+          pointer-events: none;
+          /* -- */
+          background-position: 100% var(--ftbr-module-clickable-image-pos, 50%);
+          background-size: cover;
+          background-image: var(--ftbr-module-clickable-bg-image-hover, none);
+          background-repeat: no-repeat;
+          /* -- */
+          filter:
+            brightness(var(--module-clickable-filter-brightness-hover, 1))
+            contrast(var(--module-clickable-filter-contrast-hover, 1))
+            grayscale(var(--module-clickable-filter-grayscale-hover, 0))
+            hue-rotate(var(--module-clickable-filter-hue-rotate-hover, 0deg))
+            invert(var(--module-clickable-filter-invert-hover, 0))
+            opacity(var(--module-clickable-filter-opacity-hover, 1))
+            saturate(var(--module-clickable-filter-saturate-hover, 1))
+            sepia(var(--module-clickable-filter-sepia-hover, 0));
+          /* -- */
+          transition:
+            filter var(--modules-transition-filter, 0.4s ease),
+            opacity var(--modules-transition-bg-image, 0.4s ease);
+        }
+        /* Ensure text does not go under */
+        > * {
+          position: relative;
+          z-index: 2;
+        }
+        /* -- */
+        &:hover {
+          background-color: var(--ftbr-module-clickable-bg-color-hovered, #3e3d3d);
+          /* Required. Otherwise, on hover, items will have white-ish edges */
+          backdrop-filter: none !important;
+          /* -- */
+          &::before {
+            opacity: 0;
+          }
+          /* -- */
+          &::after {
+            opacity: 1;
+          }
+        }
+        /* -- */
+        &:focus,
+        &:active {
+          background-color: var(--ftbr-module-clickable-bg-color-focused, #4b4a4a);
+          /* -- */
+          &::before {
+            opacity: 0;
+          }
+          /* -- */
+          &::after {
+            opacity: 1;
+            background-image: var(--ftbr-module-clickable-bg-image-focused, none);
+          }
+        }
+      }
+      /* --------------------
+      ! Unclickable Modules
+      -------------------- */
+      &:not(.ft-bar-item-clickable) {
+        background-color: var(--ftbr-module-unclickable-bg-color, #3a3a3b);
+        /* Background Image - Base */
+        &::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          opacity: 1;
+          border-radius: 0px;
+          z-index: 0;
+          pointer-events: none;
+          /* -- */
+          background-position: 100% var(--ftbr-module-unclickable-image-pos, 50%);
+          background-size: cover;
+          background-image: var(--ftbr-module-unclickable-bg-image, none);
+          background-repeat: no-repeat;
+          /* -- */
+          filter:
+            brightness(var(--module-unclickable-filter-brightness, 1))
+            contrast(var(--module-unclickable-filter-contrast, 1))
+            grayscale(var(--module-unclickable-filter-grayscale, 0))
+            hue-rotate(var(--module-unclickable-filter-hue-rotate, 0deg))
+            invert(var(--module-unclickable-filter-invert, 0))
+            opacity(var(--module-unclickable-filter-opacity, 1))
+            saturate(var(--module-unclickable-filter-saturate, 1))
+            sepia(var(--module-unclickable-filter-sepia, 0));
+          /* -- */
+          transition:
+            filter var(--modules-transition-filter, 0.4s ease),
+            opacity var(--modules-transition-bg-image, 0.4s ease);
+        }
+        /* Background Image - Hover */
+        &::after {
+          content: "";
+          position: absolute;
+          inset: 0;
+          opacity: 0;
+          border-radius: 0px;
+          z-index: 0;
+          pointer-events: none;
+          /* -- */
+          background-position: 100% var(--ftbr-module-unclickable-image-pos, 50%);
+          background-size: cover;
+          background-image: var(--ftbr-module-unclickable-bg-image-hover, none);
+          background-repeat: no-repeat;
+          /* -- */
+          filter:
+            brightness(var(--module-unclickable-filter-brightness-hover, 1))
+            contrast(var(--module-unclickable-filter-contrast-hover, 1))
+            grayscale(var(--module-unclickable-filter-grayscale-hover, 0))
+            hue-rotate(var(--module-unclickable-filter-hue-rotate-hover, 0deg))
+            invert(var(--module-unclickable-filter-invert-hover, 0))
+            opacity(var(--module-unclickable-filter-opacity-hover, 1))
+            saturate(var(--module-unclickable-filter-saturate-hover, 1))
+            sepia(var(--module-unclickable-filter-sepia-hover, 0));
+          /* -- */
+          transition:
+            filter var(--modules-transition-filter, 0.4s ease),
+            opacity var(--modules-transition-bg-image, 0.4s ease);
+        }
+        /* -- */
+        /* Ensure text doesn't go under */
+        > * {
+          position: relative;
+          z-index: 2;
+        }
+        &:hover {
+          background-color: var(--ftbr-module-unclickable-bg-color-hovered, #3e3d3d);
+          /* -- */
+          &::before {
+            opacity: 0;
+          }
+          /* -- */
+          &::after {
+            opacity: 1;
+          }
+        }
+      }
+    }
+
+    /* -----------------------------------
+    ! * Workspace Modules
+    ------------------------------------ */
+    /* ? Named and Numbered Workspace - Inactive */
+    #\@default\/workspaces-numbered .ft-bar-item,
+    #\@default\/workspaces-named .ft-bar-item {
+      color: var(--inactive-name-num-work-color, #757d81) !important;
+      background-color: var(--inactive-name-num-work-bgcolor, #3a3a3b);
+      /* ------- */
+      border-top: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-top, solid) var(--inactive-name-num-work-bdr-color-top, #2e2e2e);
+      border-bottom: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-bot, solid) var(--inactive-name-num-work-bdr-color-bot, #2e2e2e);
+      border-right: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-right, solid) var(--inactive-name-num-work-bdr-color-right, #2e2e2e);
+      border-left: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-left, solid) var(--inactive-name-num-work-bdr-color-left, #2e2e2e);
+      border-top-left-radius: var(--inactive-name-num-work-bdr-radius-topl, 13px);
+      border-bottom-left-radius: var(--inactive-name-num-work-bdr-radius-botl, 13px);
+      border-top-right-radius: var(--inactive-name-num-work-bdr-radius-topr, 13px);
+      border-bottom-right-radius: var(--inactive-name-num-work-bdr-radius-botr, 13px);
+      /* ------- */
+      transition:
+        border-radius var(--workspace-nn-bdr-rounding-transition, 1.0s ease),
+        border-color var(--workspace-nn-bdr-color-transition, 0.4s ease),
+        color var(--workspace-nn-color-transition, 0.4s ease),
+        background-color var(--workspace-nn-bg-color-transition, 0.4s ease);
+      /* ------ */
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 1;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--inactive-name-num-work-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--inactive-name-num-work-bg-image, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--inactive-name-num-work-filter-brightness, 1))
+          contrast(var(--inactive-name-num-work-filter-contrast, 1))
+          grayscale(var(--inactive-name-num-work-filter-grayscale, 0))
+          hue-rotate(var(--inactive-name-num-work-filter-hue-rotate, 0deg))
+          invert(var(--inactive-name-num-work-filter-invert, 0))
+          opacity(var(--inactive-name-num-work-filter-opacity, 1))
+          saturate(var(--inactive-name-num-work-filter-saturate, 1))
+          sepia(var(--inactive-name-num-work-filter-sepia, 0));
+        /* -- */
+        transition:
+          filter var(--workspace-nn-graphic-filters-transition, 0.4s ease),
+          opacity var(--workspace-nn-bg-graphic-transition, 0.4s ease);
+      }
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--inactive-name-num-work-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--inactive-name-num-work-bg-image-state, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--inactive-name-num-work-filter-brightness-hover, 1))
+          contrast(var(--inactive-name-num-work-filter-contrast-hover, 1))
+          grayscale(var(--inactive-name-num-work-filter-grayscale-hover, 0))
+          hue-rotate(var(--inactive-name-num-work-filter-hue-rotate-hover, 0deg))
+          invert(var(--inactive-name-num-work-filter-invert-hover, 0))
+          opacity(var(--inactive-name-num-work-filter-opacity-hover, 1))
+          saturate(var(--inactive-name-num-work-filter-saturate-hover, 1))
+          sepia(var(--inactive-name-num-work-filter-sepia-hover, 0));
+        /* -- */
+        transition:
+          filter var(--workspace-nn-graphic-filters-transition, 0.4s ease),
+          opacity var(--workspace-nn-bg-graphic-transition, 0.4s ease);
+      }
+      /* Ensure text doesn't go under */
+      > * {
+        position: relative;
+        z-index: 2;
+      }
+      /* ------- */
+      &:active,
+      &:hover {
+        color: var(--inactive-name-num-work-color-state, #8e9598) !important;
+        background-color: var(--inactive-name-num-work-bgcolor-state, #3e3d3d);
+        /* ----- */
+        border-top: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-top-state, solid) var(--inactive-name-num-work-bdr-color-top-state, #363636);
+        border-bottom: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-bot-state, solid) var(--inactive-name-num-work-bdr-color-bot-state, #363636);
+        border-right: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-right-state, solid) var(--inactive-name-num-work-bdr-color-right-state, #363636);
+        border-left: var(--inactive-name-num-work-bdr-thickness, 2px) var(--inactive-name-num-work-bdr-style-left-state, solid) var(--inactive-name-num-work-bdr-color-left-state, #363636);
+        border-top-left-radius: var(--inactive-name-num-work-bdr-radius-topl-state, 13px);
+        border-bottom-left-radius: var(--inactive-name-num-work-bdr-radius-botl-state, 13px);
+        border-top-right-radius: var(--inactive-name-num-work-bdr-radius-topr-state, 13px);
+        border-bottom-right-radius: var(--inactive-name-num-work-bdr-radius-botr-state, 13px);
+        /* -- */
+        &::before {
+          opacity: 0;
+        }
+        /* -- */
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+
+    /* ? Named & Numbered Workspace Current - Active */
+    #\@default\/workspaces-numbered .ft-bar-item-active,
+    #\@default\/workspaces-named .ft-bar-item-active {
+      color: var(--active-name-num-work-color, #bcc0c2) !important;
+      background-color: var(--active-name-num-work-bgcolor, #474a4a);
+      /* ---- */
+      border-top: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-top, solid) var(--active-name-num-work-bdr-color-top, #3f4242);
+      border-bottom: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-bot, solid) var(--active-name-num-work-bdr-color-bot, #3f4242);
+      border-right: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-right, solid) var(--active-name-num-work-bdr-color-right, #3f4242);
+      border-left: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-left, solid) var(--active-name-num-work-bdr-color-left, #3f4242);
+      border-top-left-radius: var(--active-name-num-work-bdr-radius-topl, 13px);
+      border-bottom-left-radius: var(--active-name-num-work-bdr-radius-botl, 13px);
+      border-top-right-radius: var(--active-name-num-work-bdr-radius-topr, 13px);
+      border-bottom-right-radius: var(--active-name-num-work-bdr-radius-botr, 13px);
+      /* ------- */
+      transition:
+        border-radius var(--workspace-nn-bdr-rounding-transition, 1.0s ease),
+        border-color var(--workspace-nn-bdr-color-transition, 0.4s ease),
+        color var(--workspace-nn-color-transition, 0.4s ease),
+        background-color var(--workspace-nn-bg-color-transition, 0.4s ease);
+      /* ------ */
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 1;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--active-name-num-work-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--active-name-num-work-bg-image, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--active-name-num-work-filter-brightness, 1))
+          contrast(var(--active-name-num-work-filter-contrast, 1))
+          grayscale(var(--active-name-num-work-filter-grayscale, 0))
+          hue-rotate(var(--active-name-num-work-filter-hue-rotate, 0deg))
+          invert(var(--active-name-num-work-filter-invert, 0))
+          opacity(var(--active-name-num-work-filter-opacity, 1))
+          saturate(var(--active-name-num-work-filter-saturate, 1))
+          sepia(var(--active-name-num-work-filter-sepia, 0));
+        /* -- */
+        transition:
+          filter var(--workspace-nn-graphic-filters-transition, 0.4s ease),
+          opacity var(--workspace-nn-bg-graphic-transition, 0.4s ease);
+      }
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--active-name-num-work-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--active-name-num-work-bg-image-state, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--active-name-num-work-filter-brightness-hover, 1))
+          contrast(var(--active-name-num-work-filter-contrast-hover, 1))
+          grayscale(var(--active-name-num-work-filter-grayscale-hover, 0))
+          hue-rotate(var(--active-name-num-work-filter-hue-rotate-hover, 0deg))
+          invert(var(--active-name-num-work-filter-invert-hover, 0))
+          opacity(var(--active-name-num-work-filter-opacity-hover, 1))
+          saturate(var(--active-name-num-work-filter-saturate-hover, 1))
+          sepia(var(--active-name-num-work-filter-sepia-hover, 0));
+        /* -- */
+        transition:
+          filter var(--workspace-nn-graphic-filters-transition, 0.4s ease),
+          opacity var(--workspace-nn-bg-graphic-transition, 0.4s ease);
+      }
+      /* Ensure text doesn't go under */
+      > * {
+        position: relative;
+        z-index: 2;
+      }
+      /* ------- */
+      &:active,
+      &:hover {
+        color: var(--active-name-num-work-color-state, #d1d4d5) !important;
+        background-color: var(--active-name-num-work-bgcolor-state, #474a4a);
+        /* ---- */
+        border-top: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-top-state, solid) var(--active-name-num-work-bdr-color-top-state, #3f4242);
+        border-bottom: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-bot-state, solid) var(--active-name-num-work-bdr-color-bot-state, #3f4242);
+        border-right: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-right-state, solid) var(--active-name-num-work-bdr-color-right-state, #3f4242);
+        border-left: var(--active-name-num-work-bdr-thickness, 2px) var(--active-name-num-work-bdr-style-left-state, solid) var(--active-name-num-work-bdr-color-left-state, #3f4242);
+        border-top-left-radius: var(--active-name-num-work-bdr-radius-topl-state, 13px);
+        border-bottom-left-radius: var(--active-name-num-work-bdr-radius-botl-state, 13px);
+        border-top-right-radius: var(--active-name-num-work-bdr-radius-topr-state, 13px);
+        border-bottom-right-radius: var(--active-name-num-work-bdr-radius-botr-state, 13px);
+        /* ----- */
+        &::before {
+          opacity: 0;
+        }
+        /* -- */
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+
+     /* Dotted workspace */
+    .ft-bar-item:has(.workspace-dot) {
+      background-color: var(--dotted-basel-bgcolor, #3a3a3b);
+      /* ---- */
+      border-top: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-top, solid) var(--dotted-basel-bdr-color-top, #2e2e2e);
+      border-bottom: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-bot, solid) var(--dotted-basel-bdr-color-bot, #2e2e2e);
+      border-right: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-right, solid) var(--dotted-basel-bdr-color-right, #2e2e2e);
+      border-left: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-left, solid) var(--dotted-basel-bdr-color-left, #2e2e2e);
+      border-top-left-radius: var(--dotted-basel-bdr-radius-topl, 13px);
+      border-bottom-left-radius: var(--dotted-basel-bdr-radius-botl, 13px);
+      border-top-right-radius: var(--dotted-basel-bdr-radius-topr, 13px);
+      border-bottom-right-radius: var(--dotted-basel-bdr-radius-botr, 13px);
+      /* -- */
+      transition:
+        border-radius var(--workspace-dt-bdr-rounding-transition, 1.0s ease),
+        border-color var(--workspace-dt-bdr-color-transition, 0.4s ease),
+        background-color var(--workspace-dt-bg-color-transition, 0.4s ease) !important;
+      /* ----- */
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 1;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--dotted-basel-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--dotted-basel-bg-image, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--dotted-basel-filter-brightness, 1))
+          contrast(var(--dotted-basel-filter-contrast, 1))
+          grayscale(var(--dotted-basel-filter-grayscale, 0))
+          hue-rotate(var(--dotted-basel-filter-hue-rotate, 0deg))
+          invert(var(--dotted-basel-filter-invert, 0))
+          opacity(var(--dotted-basel-filter-opacity, 1))
+          saturate(var(--dotted-basel-filter-saturate, 1))
+          sepia(var(--dotted-basel-filter-sepia, 0));
+        /* -- */
+        transition:
+          filter var(--workspace-dt-graphic-filters-transition, 0.4s ease),
+          opacity var(--workspace-dt-bg-graphic-transition, 0.4s ease);
+      }
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        border-radius: 0px;
+        z-index: 0;
+        pointer-events: none;
+        /* -- */
+        background-position: 100% var(--dotted-basel-image-pos, 50%);
+        background-size: cover;
+        background-image: var(--dotted-basel-bg-image-state, none);
+        background-repeat: no-repeat;
+        /* -- */
+        filter:
+          brightness(var(--dotted-basel-filter-brightness-hover, 1))
+          contrast(var(--dotted-basel-filter-contrast-hover, 1))
+          grayscale(var(--dotted-basel-filter-grayscale-hover, 0))
+          hue-rotate(var(--dotted-basel-filter-hue-rotate-hover, 0deg))
+          invert(var(--dotted-basel-filter-invert-hover, 0))
+          opacity(var(--dotted-basel-filter-opacity-hover, 1))
+          saturate(var(--dotted-basel-filter-saturate-hover, 1))
+          sepia(var(--dotted-basel-filter-sepia-hover, 0));
+        /* -- */
+        transition:
+          filter var(--workspace-dt-graphic-filters-transition, 0.4s ease),
+          opacity var(--workspace-dt-bg-graphic-transition, 0.4s ease);
+      }
+      /* Ensure elements don't go under */
+      > * {
+        position: relative;
+        z-index: 2;
+      }
+      /* ------- */
+      &:active,
+      &:hover {
+        background-color: var(--dotted-basel-bgcolor-state, #3e3d3d);
+        /* ---- */
+        border-top: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-top-state, solid) var(--dotted-basel-bdr-color-top-state, #363636);
+        border-bottom: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-bot-state, solid) var(--dotted-basel-bdr-color-bot-state, #363636);
+        border-right: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-right-state, solid) var(--dotted-basel-bdr-color-right-state, #363636);
+        border-left: var(--dotted-basel-bdr-thickness, 2px) var(--dotted-basel-bdr-style-left-state, solid) var(--dotted-basel-bdr-color-left-state, #363636);
+        border-top-left-radius: var(--dotted-basel-bdr-radius-topl-state, 13px);
+        border-bottom-left-radius: var(--dotted-basel-bdr-radius-botl-state, 13px);
+        border-top-right-radius: var(--dotted-basel-bdr-radius-topr-state, 13px);
+        border-bottom-right-radius: var(--dotted-basel-bdr-radius-botr-state, 13px);
+        /* ----- */
+        &::before {
+          opacity: 0;
+        }
+        /* -- */
+        &::after {
+          opacity: 1;
+        }
+      }
+    }
+    .ft-bar-item {
+      .workspaces {
+        gap: var(--dotted-elem-sep, 11px);
+        .workspace-dot {
+          width: var(--dotted-elem-inactive-width, 6px);
+          height: var(--dotted-elem-inactive-height, 6px);
+          background-color: var(--dotted-elem-inactive-color, #8f9396);
+          border-radius: var(--dotted-elem-inactive-rounding, 3px);
+          transition:
+            border-radius var(--dotted-elem-rounding-transition, 0.4s ease),
+            background-color var(--dotted-elem-color-transition, 0.4s ease),
+            width var(--dotted-elem-width-transition, 0.4s ease),
+            height var(--dotted-elem-height-transition, 0.4s ease) !important;
+          &:hover,
+          &:active {
+            filter: none !important;
+            width: var(--dotted-elem-inactive-width-state, 6px);
+            height: var(--dotted-elem-inactive-height-state, 6px);
+            background-color: var(--dotted-elem-inactive-color-state, #a6aaac);
+            border-radius: var(--dotted-elem-inactive-rounding-state, 3px);
+          }
+          &.workspace-dot-active {
+            width: var(--dotted-elem-active-width, 18px);
+            height: var(--dotted-elem-active-height, 6px);
+            background-color: var(--dotted-elem-active-color, #bcc0c2);
+            border-radius: var(--dotted-elem-active-rounding, 3px);
+            &:hover,
+            &:active {
+              width: var(--dotted-elem-active-width-state, 18px);
+              height: var(--dotted-elem-active-height-state, 6px);
+              background-color: var(--dotted-elem-active-color-state, #e4e2e2);
+              border-radius: var(--dotted-elem-active-rounding-state, 3px);
+            }
+          }
+        }
+      }
+    }
+
+    /* ? Visually center the toolbar userfolder module content */
+    #\@default\/user-folder .ft-bar-item-content {
+      transform: translateX(-1px);
+    }
+    /* * Control for the user pfp on the toolbar */
+    #\@default\/user-folder .ft-bar-item-content img {
+      border-radius: var(--ftbr-toolbar-userhome-pfp-rounding, 10px);
+      border: var(--ftbr-toolbar-userhome-pfp-border-thickness, 1px) var(--ftbr-toolbar-userhome-pfp-border-style, solid) var(--ftbr-toolbar-userhome-pfp-border-color, #363636);
+      transition:
+        border-color var(--ftbr-toolbar-pfp-transition-border-color, 0.4s ease);
+    }
+    #\@default\/user-folder:hover .ft-bar-item-content img {
+      border-color: var(--ftbr-toolbar-userhome-pfp-border-color-hover, #333333);
+    }
+sharedStyles: ''
