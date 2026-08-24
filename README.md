@@ -7,7 +7,13 @@ This Is a Full Theme Crated By all Of Seelen Community Members
 1. You'll Need git (Download It)
 2. Open terminal (press win + x then terminal(or windows powershell if in windows 10)) or just search for it
 3. excute in your terminal `git clone https://github.com/XiaolingisTheBest/Seelen-Community`
-4. make a branch by git checkout -b [Name Of your Theme] followed by (Your Github UserName)
+4. Go to The Brach Which you'll need to add your Config Which are:
+    1. apps-menu
+    2. dock
+    3. power-menu
+    4. toolbar
+    5. wm-manager
+Or Create A Pull Request with the name of the config
 5. Every Three Days I will update The Themes
 
 
@@ -23,6 +29,9 @@ This Is a Full Theme Crated By all Of Seelen Community Members
 **A:** Either Wait Until @Eythann Updates It Or Wait 3 days until i push it to github
 
 # The Credits Board
+
+K-ivy @K-Ivy on github
+For Making the code for the dock, toolbar, wm manager
 
 Will Get Updated When The Theme Is Released
 
