@@ -1,0 +1,596 @@
+id: '@xiaolingisdabest/Seelen-Community'
+metadata:
+  displayName:
+    en: Seelen Community Theme
+  description:
+    en: >-
+      A theme Made By Seelen Community. 
+  tags:
+    - apps-menu
+  appTargetVersion:
+    - 2
+    - 8
+    - 2
+  path: null
+  filename: null
+  bundled: false
+  downloaded_at: null
+settings:
+# |-----------------------------------------| #
+# |                                         | #
+# |      Apps Menu Background Settings      | #
+# |                                         | #
+# |-----------------------------------------| #
+  - group:
+        header: ⁂ Apps Menu Background Settings ⁂
+        items:
+          - syntax: <color>
+            label: ↣ Background Color
+            description: null
+            tip: null
+            name: '--apps-menu-bg-color'
+            initialValue: '#272727d4'
+          - group:
+              header:  
+              items: 
+                - syntax: <color>
+                  label: ↳ On Hover
+                  description: null
+                  tip: null
+                  name: '--apps-menu-bg-hover-color'
+                  initialValue: '#272727e5'
+          - syntax: <string>
+            label: ↣ Background Filter
+            description: null
+            tip: you can set the background filter using CSS backdrop-filter property values. For example > none | blur() | brightness() | contrast() | drop-shadow() | grayscale() | hue-rotate() | invert() | opacity() | saturate() | sepia() [note > add space between values.] it will be applied only to the background image and color, not the content of the apps menu.
+            name: '--apps-menu-background-filter'
+            initialValue: 'none'
+          - syntax: <string>
+            label: ↣ Background Image URL
+            description: Choose an image URL to set as the background of the apps menu. Leave empty for no background image.
+            tip: It will override the background color. You can use online image URLs or local file paths. For local files, use the format "file:///C:/path/to/your/image.jpg".
+            name: '--apps-menu-bg-image-url'
+            initialValue: 'url("")'
+          - syntax: <string>
+            label: ↣ Background image Settings
+            description: null
+            tip: you can set the background image settings using CSS background-size property values. For example > "cover " or "contain top left".
+            name: '--apps-menu-bg-image-settings'
+            initialValue: 'cover'
+
+# |-----------------------------------------| #
+# |                                         | #
+# |        Apps Menu Header Settings        | #
+# |                                         | #
+# |-----------------------------------------| #
+
+  - group:
+        Header: ⁂ Apps Menu Header Settings ⁂
+        items:
+         - syntax: <color>
+           label: ↣ Theme Selection
+           description: null
+           tip: null
+           name: '--Seelen-theme-selection'
+           initialValue: 'User Theme'
+           options:
+             - User Theme (Xiaolingisdabest)
+        header: ⁂ Apps Menu Header Settings ⁂
+        items:
+          - syntax: <color>
+            label: ↣ Header Background Color
+            description: null
+            tip: null
+            name: '--apps-menu-header-bg-color'
+            initialValue: '#272727d4'
+          - group:
+              header:  
+              items: 
+                - syntax: <color>
+                  label: ↳ On Hover
+                  description: null
+                  tip: null
+                  name: '--apps-menu-header-bg-hover-color'
+                  initialValue: '#272727e5'
+          - syntax: <string>
+            label: ↣ Header Background Filter
+            description: null
+            tip: null
+            name: '--apps-menu-header-backdrop-filter'
+            initialValue: 'none'
+          - syntax: <string>
+            label: ↣ Header Background Image URL
+            description: 
+            tip: null
+            name: '--apps-menu-header-bg-image-url'
+            initialValue: 'url("")'
+          - syntax: <string>
+            label: ↣ Header Background image Settings
+            description: null
+            tip: null
+            name: '--apps-menu-header-bg-image-settings'
+            initialValue: 'cover '
+          - syntax: <color>
+            label: ↣ Header Text Color
+            description: null
+            tip: null
+            name: '--apps-menu-header-text-color'
+            initialValue: '#fdfdfdd4'
+          - syntax: <length>
+            label: ↣ Header font size
+            description: null
+            tip: null
+            name: '--apps-menu-header-font-size'
+            initialValue: 0.9
+            initialValueUnit: rem
+          - syntax: <string>
+            label: ↣ Header Font Family
+            description: null
+            tip: Choose Any Font Installed On Your Device
+            name: '--apps-menu-header-font-family'
+            initialValue: 'inherit'
+
+# |-----------------------------------------| #
+# |                                         | #
+# |         Apps Menu Body Settings         | #
+# |                                         | #
+# |-----------------------------------------| #
+
+  - group:
+        header: ⁂ Apps Menu Body Settings ⁂
+        items:
+          - syntax: <color>
+            label: ↣ Body Text Color
+            description: null
+            tip: null
+            name: '--apps-menu-body-text-color'
+            initialValue: '#fdfdfdd4'
+          - syntax: <length>
+            label: ↣ Body font size
+            description: null
+            tip: null
+            name: '--apps-menu-body-font-size'
+            initialValue: 16
+            initialValueUnit: px
+          - syntax: <string>
+            label: ↣ Body Font Style
+            description: null
+            tip: null
+            name: '--apps-menu-body-font-style'
+            initialValue: 'normal'
+            options:
+             - normal
+             - italic
+             - oblique
+          - syntax: <string>
+            label: ↣ Body Font Weight
+            description: null
+            tip: null
+            name: '--apps-menu-body-font-weight'
+            initialValue: 'normal'
+            options:
+             - normal
+             - bold
+             - bolder
+             - lighter
+             - 100
+             - 200
+             - 300
+             - 400
+             - 500
+             - 600
+             - 700
+             - 800
+             - 900
+          - syntax: <string>
+            label: ↣ Body Text Transform
+            description: null
+            tip: null
+            name: '--apps-menu-body-text-transform'
+            initialValue: 'none'
+            options:
+             - none
+             - capitalize
+             - uppercase
+             - lowercase
+          - syntax: <string>
+            label: ↣ Body Font Family
+            description: null
+            tip: null
+            name: '--apps-menu-body-font-family'
+            initialValue: 'inherit'
+# |-----------------------------------------| #
+# |                                         | #
+# |        Apps Menu Layout Settings        | #
+# |                                         | #
+# |-----------------------------------------| #
+  - group:
+        header: ⁂ Apps Menu Layout ⁂
+        items:
+          - syntax: <string>
+            label: ↣ Apps Menu Layout
+            description: null
+            tip: Choose between "grid" and "list" layout for the apps menu.
+            name: '--apps-menu-layout'
+            initialValue: 'Grid'
+            options:
+              - Grid
+              - List
+# |-----------------------------------------| #
+# |                                         | #
+# |    Apps Menu Footer [left] Settings     | #
+# |                                         | #
+# |-----------------------------------------| #
+  - group:
+        header: ⁂ Apps Menu Footer [left] Settings ⁂
+        items:
+          - syntax: <color>
+            label: ↣ Footer Left Background Color
+            description: null
+            tip: null
+            name: '--apps-menu-footer-left-bg-color'
+            initialValue: '#3a3a3a00'
+          - group:
+              header:  
+              items: 
+                - syntax: <color>
+                  label: ↳ On Hover
+                  description: null
+                  tip: null
+                  name: '--apps-menu-footer-left-bg-hover-color'
+                  initialValue: '#272727e5'
+          - syntax: <length>
+            label: ↣ Footer Left Border Rounding
+            description: null
+            tip: null
+            name: '--apps-menu-footer-left-border-radius'
+            initialValue: 5
+            initialValueUnit: px
+          - syntax: <string>
+            label: ↣ Footer Left Background Image URL
+            description: 
+            tip: null
+            name: '--apps-menu-footer-left-bg-image-url'
+            initialValue: 'url("")'
+          - syntax: <string>
+            label: ↣ Footer Left Background image Settings
+            description: null
+            tip: null
+            name: '--apps-menu-footer-left-bg-image-settings'
+            initialValue: 'cover '
+          - syntax: <color>
+            label: ↣ Footer Left Text Color
+            description: null
+            tip: null
+            name: '--apps-menu-footer-left-text-color'
+            initialValue: '#fdfdfdd4'
+          - syntax: <length>
+            label: ↣ Footer Left font size
+            description: null
+            tip: null
+            name: '--apps-menu-footer-left-font-size'
+            initialValue: 16
+            initialValueUnit: px
+          - syntax: <string>
+            label: ↣ Footer Left Font Family
+            description: null
+            tip: null
+            name: '--apps-menu-footer-left-font-family'
+            initialValue: 'inherit'
+          - syntax: <length>
+            label: ↣ Footer Left User Picture Border Radius
+            description: null
+            tip: null
+            name: '--apps-menu-footer-left-user-picture-border-radius'
+            initialValue: 100
+            initialValueUnit: '%'
+# |-----------------------------------------| #
+# |                                         | #
+# |    Apps Menu Footer [right] Settings    | #
+# |                                         | #
+# |-----------------------------------------| #
+  - group:
+        header: ⁂ Apps Menu Footer [right] Settings ⁂
+        items:
+          - syntax: <color>
+            label: ↣ Footer Right icons Color
+            description: null
+            tip: null
+            name: '--apps-menu-footer-right-icons-color'
+            initialValue: '#fdfdfdff'
+# |-----------------------------------------| #
+# |                                         | #
+# |     Apps Menu Context Menu Settings     | #
+# |                                         | #
+# |-----------------------------------------| #
+  - group:
+        header: ⁂ Apps Menu context menu Settings ⁂
+        items:
+          - syntax: <color>
+            label: ↣ context menu Background Color
+            description: null
+            tip: null
+            name: '--apps-menu-context-menu-bg-color'
+            initialValue: '#5a5a5aaa'
+          - group:
+              header:  
+              items: 
+                - syntax: <color>
+                  label: ↳ On Hover
+                  description: null
+                  tip: null
+                  name: '--apps-menu-context-menu-bg-hover-color'
+                  initialValue: '#272727e5'
+          - syntax: <length>
+            label: ↣ Context Menu Border Length
+            description: null
+            tip: null
+            name: '--apps-menu-context-menu-border-length'
+            initialValue: 1
+            initialValueUnit: px
+          - group:
+                header:  
+                items:
+                  - syntax: <length>
+                    label: ↳ On Hover
+                    description: null
+                    tip: null
+                    name: '--apps-menu-context-menu-border-radius-hover'
+                    initialValue: 1
+                    initialValueUnit: px
+          - syntax: <color>
+            label: ↣ Context Menu Border Type
+            description: null
+            tip: null
+            name: '--apps-menu-context-menu-border-type'
+            initialValue: 'Solid'
+            options:
+              - Solid
+              - Dashed
+              - Dotted
+              - Double
+              - Groove
+              - Ridge
+              - Inset
+              - Outset
+              - None
+          - group:
+                header:  
+                items:
+                  - syntax: <string>
+                    label: ↳ On Hover
+                    description: null
+                    tip: null
+                    name: '--apps-menu-context-menu-border-type-hover'
+                    initialValue: 'Solid'
+                    options:
+                      - Solid
+                      - Dashed
+                      - Dotted
+                      - Double
+                      - Groove
+                      - Ridge
+                      - Inset
+                      - Outset
+                      - None
+          - syntax: <color>
+            label: ↣ Context Menu Border Color
+            description: null
+            tip: null
+            name: '--apps-menu-context-menu-border-color'
+            initialValue: '#00000000'
+          - group:
+                header:  
+                items:
+                  - syntax: <color>
+                    label: ↳ On Hover
+                    description: null
+                    tip: null
+                    name: '--apps-menu-context-menu-border-color-hover'
+                    initialValue: '#000000ff'
+          - syntax: <string>
+            label: ↣ Context Menu Background Image URL
+            description: 
+            tip: null
+            name: '--apps-menu-context-menu-bg-image-url'
+            initialValue: 'url("")'
+          - syntax: <string>
+            label: ↣ Context Menu Background image Settings
+            description: null
+            tip: null
+            name: '--apps-menu-context-menu-bg-image-settings'
+            initialValue: 'cover '
+          - group:
+                header: ⁂ Context Menu Body Settings ⁂
+                items:
+                  - syntax: <color>
+                    label: ↣ Context Menu Body Text Color
+                    description: null
+                    tip: null
+                    name: '--apps-menu-context-menu-item-text-color'
+                    initialValue: '#000000ff'
+                  - syntax: <length>
+                    label: ↣ Context Menu Body Font Size
+                    description: null
+                    tip: null
+                    name: '--apps-menu-context-menu-item-font-size'
+                    initialValue: 14
+                    initialValueUnit: px
+                  - syntax: <string>
+                    label: ↣ Context Menu Body Font Family
+                    description: null
+                    tip: null
+                    name: '--apps-menu-context-menu-item-font-family'
+                    initialValue: 'inherit'
+# |-----------------------------------------| #
+# |                                         | #
+# |        You'll Put Your Code Here        | #
+# |                                         | #
+# |-----------------------------------------| #
+
+styles:
+  '@seelen/apps-menu': >
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |      Apps Menu Background Settings      | #
+    # |                                         | #
+    # |-----------------------------------------| #
+    */
+    .apps-menu {
+      background-color: var(--apps-menu-bg-color, #272727d4) !important;
+      background-image: var(--apps-menu-bg-image-url)!important;
+      background-size: var(--apps-menu-bg-image-settings, cover)!important;
+    }
+    .apps-menu:hover {
+      background-color: var(--apps-menu-bg-hover-color, #272727e5); !important;
+    }
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |        Apps Menu Header Settings        | #
+    # |                                         | #
+    # |-----------------------------------------| #
+    */
+    .apps-menu-header {
+      background-color: var(--apps-menu-header-bg-color, #272727d4) !important;
+      backdrop-filter: var(--apps-menu-header-backdrop-filter, none) !important;
+      background-image: var(--apps-menu-header-bg-image-url, ) !important;
+      background-size: var(--apps-menu-header-bg-image-settings, cover ) !important;
+      color: var(--apps-menu-header-text-color, #fdfdfdd4) !important;
+      font-size: var(--apps-menu-header-font-size, 0.9rem) !important;
+      font-family: var(--apps-menu-header-font-family, inherit) !important;
+    }
+    .apps-menu-header:hover {
+      background-color: var(--apps-menu-header-bg-hover-color, #272727e5) !important;
+    }
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |         Apps Menu Body Settings         | #
+    # |                                         | #
+    # |-----------------------------------------| #
+    */
+    .apps-menu-body {
+      backdrop-filter: var(--apps-menu-background-filter, none) !important;
+      color: var(--apps-menu-body-text-color, #fdfdfdd4) !important;
+      font-size: var(--apps-menu-body-font-size, 16px) !important;
+      font-family: var(--apps-menu-body-font-family, inherit) !important;
+    .app-name {
+      font-style: var(--apps-menu-body-font-style, normal) !important;
+
+    }
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |        Apps Menu Layout Settings        | #
+    # |                                         | #
+    # |-----------------------------------------| #
+    */
+    .pinned-view {
+      container-name: menu-container;
+    }
+    .all-apps-view {
+      container-name: menu-container;
+    }
+    @container menu-container style(--apps-menu-layout: Grid) {
+      
+      .pinned-view-list,
+      .all-apps-view-list {
+        display: grid;
+        grid-template-columns: repeat(var(--columns), 1fr);
+        gap: 1rem;
+      }
+    }
+    @container menu-container style(--apps-menu-layout: List) {
+      
+      .all-apps-view-list {
+        display: flex ;
+        flex-direction: column ;
+        flex-wrap: wrap ;
+        align-content: flex-start ;
+        justify-content: flex-start ;
+        align-items: flex-start ;
+      }
+      .pinned-view-list {
+        display: flex ;
+        flex-direction: column ;
+        flex-wrap: wrap ;
+        align-content: flex-start ;
+        justify-content: flex-start ;
+        align-items: flex-start ;
+      }
+      .app {
+        display: flex !important;
+      }
+      .app-icon {
+        width: 100px !important;
+        height: 100px !important;
+        }
+      }
+    }
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |    Apps Menu Footer [left] Settings     | #
+    # |                                         | #
+    # |-----------------------------------------| #
+    */
+    .apps-menu-footer-left {
+      background-color: var(--apps-menu-footer-left-bg-color, #3a3a3a00) !important;
+      background-image: var(--apps-menu-footer-left-bg-image-url, ) !important;
+      background-size: var(--apps-menu-footer-left-bg-image-settings, cover ) !important;
+      border-radius: var(--apps-menu-footer-left-border-radius, 5px) !important;
+      color: var(--apps-menu-footer-left-text-color, #fdfdfdd4) !important;
+      font-size: var(--apps-menu-footer-left-font-size, 16px) !important;
+      font-family: var(--apps-menu-footer-left-font-family, inherit) !important;
+    }
+    .apps-menu-footer-left:hover {
+      background-color: var(--apps-menu-footer-left-bg-hover-color, #272727e5) !important;
+    }
+    .apps-menu-footer-left .user-picture {
+      border-radius: var(--apps-menu-footer-left-user-picture-border-radius, 100%) !important;
+    }
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |    Apps Menu Footer [right] Settings    | #
+    # |                                         | #
+    # |-----------------------------------------| #
+    */
+    .apps-menu-footer-right .slu-icon {
+      color: var(--apps-menu-footer-right-icons-color, #fdfdfdff) !important;
+    }
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |     Apps Menu Context Menu Settings     | #
+    # |                                         | #
+    # |-----------------------------------------| #
+    */
+    .apps-menu-context-menu {
+      background-color: var(--apps-menu-context-menu-bg-color, #5a5a5aaa) !important;
+      border-width: var(--apps-menu-context-menu-border-length, 1px) !important;
+      border-style: var(--apps-menu-context-menu-border-type, solid) !important;
+      border-color: var(--apps-menu-context-menu-border-color, #00000000) !important;
+      background-image: var(--apps-menu-context-menu-bg-image-url) !important;
+      background-size: var(--apps-menu-context-menu-bg-image-settings, cover ) !important;
+    }
+    .apps-menu-context-menu:hover {
+      background-color: var(--apps-menu-context-menu-bg-hover-color, #272727e5) !important;
+      border-width: var(--apps-menu-context-menu-border-length-hover, 1px) !important;
+      border-style: var(--apps-menu-context-menu-border-type-hover, solid) !important;
+      border-color: var(--apps-menu-context-menu-border-color-hover, #000000ff) !important;
+    }
+    .apps-menu-context-menu .item {
+      color: var(--apps-menu-context-menu-item-text-color, #000000ff) !important;
+      font-size: var(--apps-menu-context-menu-item-font-size, 14px) !important;
+      font-family: var(--apps-menu-context-menu-item-font-family, inherit) !important;
+    }
+    /*
+    # |-----------------------------------------| #
+    # |                                         | #
+    # |     End of Apps Menu Customization      | #
+    # |                                         | #
+    # |-----------------------------------------| # 
+    */
